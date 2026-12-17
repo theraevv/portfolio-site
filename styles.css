@@ -119,3 +119,135 @@ main { width: min(1080px, calc(100% - 2rem)); margin: 0 auto; padding-bottom: 3r
 @media (prefers-reduced-motion: reduce) {
   *,*::before,*::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* Portrait hero and subtle motion */
+.hero-home { min-height: min(76vh, 760px); display: grid; grid-template-columns: minmax(0,1.25fr) minmax(220px,.75fr); align-items: center; gap: clamp(2rem,6vw,5rem); }
+.hero-copy { display:flex; flex-direction:column; align-items:flex-start; gap:1.2rem; min-width:0; }
+.portrait-frame { justify-self:center; width:min(100%,320px); margin:0; padding:10px; border:2px solid var(--line); background:var(--surface); box-shadow:8px 8px 0 var(--shadow); transform:rotate(1.5deg); transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+.portrait-frame:hover { transform:rotate(0) translateY(-5px); border-color:var(--accent); box-shadow:12px 12px 0 var(--shadow); }
+.portrait { display:block; width:100%; aspect-ratio:1; object-fit:cover; object-position:center 35%; border:1px solid var(--line); }
+.portrait-frame figcaption { padding:.65rem .25rem .15rem; color:var(--accent-2); text-align:center; font-size:9px; letter-spacing:.12em; }
+.main-nav a { position:relative; padding:.25rem 0; transition:color .2s ease, transform .2s ease; }
+.main-nav a::after { content:""; position:absolute; left:0; right:100%; bottom:-5px; height:2px; background:var(--accent); transition:right .22s ease; }
+.main-nav a:hover { transform:translateY(-2px); }
+.main-nav a:hover::after,.main-nav a[aria-current="page"]::after { right:0; }
+body.page-ready main, body.page-ready .site-header, body.page-ready .site-footer { animation:page-enter .42s ease both; }
+@keyframes page-enter { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
+body.is-leaving main, body.is-leaving .site-header, body.is-leaving .site-footer { opacity:0; transform:translateY(-6px); transition:opacity .18s ease, transform .18s ease; }
+.reveal-ready { opacity:0; transform:translateY(14px); transition:opacity .45s ease, transform .45s ease; }
+.reveal-ready.is-visible { opacity:1; transform:translateY(0); }
+@media (max-width:680px) {
+  .hero-home { grid-template-columns:1fr; gap:2rem; padding-top:3rem; }
+  .hero-copy { order:1; }
+  .portrait-frame { order:0; width:min(62vw,230px); justify-self:start; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .portrait-frame,.main-nav a,.main-nav a::after,.reveal-ready,body.page-ready main,body.page-ready .site-header,body.page-ready .site-footer,body.is-leaving main,body.is-leaving .site-header,body.is-leaving .site-footer { animation:none !important; transition:none !important; transform:none !important; opacity:1 !important; }
+}
+
+
+/* Refined hero composition: keep the portrait balanced with the headline */
+.hero-home {
+  width: min(100% - 2rem, 1120px);
+  min-height: 0;
+  margin-inline: auto;
+  padding-block: clamp(3.5rem, 9vh, 6.5rem);
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 300px);
+  gap: clamp(2rem, 7vw, 6rem);
+}
+.hero-home .hero-copy { max-width: 620px; gap: 1rem; }
+.hero-home .hero-copy h1 { margin-block: .25rem; line-height: .98; }
+.hero-home .hero-copy .lead { max-width: 52ch; }
+.hero-home .portrait-frame {
+  width: min(100%, 280px);
+  justify-self: end;
+  padding: 8px;
+  transform: none;
+  box-shadow: 6px 6px 0 var(--shadow);
+}
+.hero-home .portrait-frame:hover { transform: translateY(-4px); }
+.hero-home .portrait {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 28%;
+}
+.hero-home .portrait-frame figcaption { font-size: 8px; }
+@media (max-width: 680px) {
+  .hero-home {
+    width: min(100% - 2rem, 520px);
+    grid-template-columns: minmax(0, 1fr) minmax(112px, 34%);
+    align-items: center;
+    gap: 1rem;
+    padding-block: 2.5rem 3.5rem;
+  }
+  .hero-home .hero-copy { gap: .75rem; }
+  .hero-home .hero-copy h1 { font-size: clamp(22px, 7vw, 34px); }
+  .hero-home .hero-copy .tag { font-size: 9px; }
+  .hero-home .hero-copy .lead { font-size: 12px; line-height: 1.6; }
+  .hero-home .portrait-frame {
+    width: 100%;
+    justify-self: end;
+    padding: 5px;
+  }
+  .hero-home .portrait { aspect-ratio: 3 / 4; }
+  .hero-home .portrait-frame figcaption { font-size: 7px; letter-spacing: .06em; }
+}
+@media (max-width: 390px) {
+  .hero-home { grid-template-columns: 1fr; }
+  .hero-home .portrait-frame { width: min(48%, 170px); justify-self: start; }
+}
+
+/* Put the portrait directly beside the main portfolio title */
+.hero-home {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: min(100% - 2rem, 1120px);
+  min-height: 0;
+  margin-inline: auto;
+  padding-block: clamp(3.5rem, 9vh, 6rem);
+  gap: 1.5rem;
+}
+.hero-heading-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(210px, 280px);
+  align-items: center;
+  gap: clamp(2rem, 8vw, 6rem);
+}
+.hero-title-block { min-width: 0; }
+.hero-title-block h1 { margin-block: .5rem; line-height: .98; }
+.hero-heading-row .portrait-frame {
+  width: min(100%, 270px);
+  justify-self: end;
+  align-self: center;
+  margin: 0;
+  padding: 8px;
+  transform: none;
+  box-shadow: 6px 6px 0 var(--shadow);
+}
+.hero-heading-row .portrait-frame:hover { transform: translateY(-4px); }
+.hero-heading-row .portrait {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 28%;
+}
+.hero-copy { max-width: 650px; display:flex; flex-direction:column; align-items:flex-start; gap:.85rem; }
+.hero-copy .lead { max-width: 58ch; }
+@media (max-width: 680px) {
+  .hero-home { padding-block: 2.5rem 3.5rem; gap: 1.25rem; }
+  .hero-heading-row { grid-template-columns: minmax(0, 1fr) minmax(110px, 34%); gap: .9rem; }
+  .hero-title-block .tag { font-size: 9px; }
+  .hero-title-block h1 { font-size: clamp(22px, 7vw, 34px); }
+  .hero-heading-row .portrait-frame { width: 100%; padding: 5px; }
+  .hero-heading-row .portrait { aspect-ratio: 3 / 4; }
+  .hero-heading-row .portrait-frame figcaption { font-size: 7px; letter-spacing: .05em; }
+  .hero-copy { gap: .7rem; }
+  .hero-copy .tag { font-size: 9px; }
+  .hero-copy .lead { font-size: 12px; line-height: 1.6; }
+}
+@media (max-width: 390px) {
+  .hero-heading-row { grid-template-columns: minmax(0, 1fr) minmax(100px, 36%); }
+}
