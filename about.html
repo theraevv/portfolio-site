@@ -3,93 +3,50 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="About raevfolio, a portfolio of machine learning applications and modern frontend work."
-    />
-    <title>About | raev portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <meta name="description" content="About raevfolio, a portfolio of machine learning applications and modern frontend work." />
+    <title>About | Raevfolio</title>
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <div class="grain"></div>
-
+    <div class="grain" aria-hidden="true"></div>
     <header class="site-header">
-      <a href="./index.html" class="brand">raevfolio</a>
-      <nav class="main-nav">
+      <a href="./index.html" class="brand" aria-label="Raevfolio home">RAEV.EXE</a>
+      <nav class="main-nav" aria-label="Main navigation">
         <a href="./index.html">Home</a>
         <a href="./projects.html">Projects</a>
-        <a href="./about.html">About</a>
+        <a href="./about.html" aria-current="page">About</a>
       </nav>
-      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">Light</button>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme">Light mode</button>
     </header>
-
     <main>
       <section class="section hero">
-        <h1>About</h1>
-        <p class="lead">
-          I develop practical machine learning solutions that help people make better decisions from real-world data.
-        </p>
+        <p class="tag">PLAYER PROFILE / 001</p>
+        <h1>ABOUT<br />ME</h1>
+        <p class="lead">I develop practical machine learning solutions that help people make better decisions from real-world data.</p>
       </section>
-
       <section class="section">
-        <div class="section-head">
-          <h2>About Me</h2>
-          <p>Hi, I'm Raev, a Computer Science graduate student and Data Analyst passionate about machine learning.</p>
-        </div>
+        <div class="section-head"><h2>ABOUT ME</h2><p>Hi, I'm Raev, a Computer Science graduate student and Data Analyst passionate about machine learning.</p></div>
         <div class="about-grid">
-          <p>
-            I work with datasets, models, and analytics to turn observations into useful insight.
-          </p>
-          <p>
-            This portfolio highlights ML applications that solve problem statements with clean interfaces and practical results.
-          </p>
+          <p>I work with datasets, models, and analytics to turn observations into useful insight.</p>
+          <p>This portfolio highlights ML applications that solve problem statements with clean interfaces and practical results.</p>
         </div>
       </section>
-
       <section class="section">
-        <div class="section-head">
-          <h2>Tech Stack & Skills</h2>
-          <p>Tools and technologies I work with.</p>
-        </div>
+        <div class="section-head"><h2>TECH STACK & SKILLS</h2><p>Tools and technologies I work with.</p></div>
         <div class="about-grid">
-          <p>
-            <strong>Programming:</strong> Python, JavaScript<br>
-            <strong>ML Frameworks:</strong> Scikit-learn, TensorFlow, PyTorch<br>
-            <strong>Data:</strong> Pandas, NumPy, Matplotlib<br>
-            <strong>Web:</strong> HTML, CSS, Flask
-          </p>
-          <p>
-            <strong>Other:</strong> Git, SQL<br>
-            <strong>Focus Areas:</strong> Model deployment, data visualization, predictive analytics
-          </p>
+          <p><strong>PROGRAMMING</strong><br />Python, JavaScript<br /><strong>ML FRAMEWORKS</strong><br />Scikit-learn, TensorFlow, PyTorch<br /><strong>DATA</strong><br />Pandas, NumPy, Matplotlib<br /><strong>WEB</strong><br />HTML, CSS, Flask</p>
+          <p><strong>OTHER</strong><br />Git, SQL<br /><strong>FOCUS AREAS</strong><br />Model deployment, data visualization, predictive analytics</p>
         </div>
       </section>
-
       <section class="section">
-        <div class="section-head">
-          <h2>Get In Touch</h2>
-          <p>Let's connect!</p>
-        </div>
+        <div class="section-head"><h2>GET IN TOUCH</h2><p>Let's connect!</p></div>
         <div class="about-grid">
-          <p>
-            <a href="mailto:raev.epong@outlook.com">Email: raev.epong@outlook.com</a><br>
-            <a href="https://www.linkedin.com/in/raev-pascian-epong-4269261b7">LinkedIn</a>
-          </p>
-          <p>
-            Feel free to reach out for collaborations, questions, or just to chat about ML!
-          </p>
+          <p><a href="mailto:raev.epong@outlook.com">Email: raev.epong@outlook.com</a><br /><a href="https://www.linkedin.com/in/raev-pascian-epong-4269261b7">LinkedIn</a></p>
+          <p>Feel free to reach out for collaborations, questions, or just to chat about ML!</p>
         </div>
       </section>
     </main>
-
-    <footer class="site-footer">© <span id="year"></span> raevfolio</footer>
-
+    <footer class="site-footer">© <span id="year"></span> RAEV.EXE</footer>
     <script src="./script.js"></script>
   </body>
 </html>
