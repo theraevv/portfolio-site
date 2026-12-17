@@ -15,8 +15,8 @@ const setTheme = (theme) => {
 };
 
 const savedTheme = localStorage.getItem("theme");
-const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-setTheme(savedTheme || (prefersDark ? "dark" : "light"));
+// New visitors start in light mode; an explicitly saved preference still takes priority.
+setTheme(savedTheme || "light");
 
 if (themeToggle) {
   themeToggle.addEventListener("click", () => {
