@@ -10,7 +10,15 @@ from flask import Flask, jsonify, request, send_from_directory
 from flask_cors import CORS
 
 app = Flask(__name__, static_folder=".", static_url_path="")
-CORS(app, origins=["*"])
+allowed_origins = [
+    origin.strip()
+    for origin in os.getenv(
+        "CORS_ORIGINS",
+        "http://localhost:5500,http://127.0.0.1:5500,http://localhost:3000,http://127.0.0.1:3000"
+    ).split(",")
+    if origin.strip()
+]
+CORS(app, origins=allowed_origins)
 
 MODELS_DIR = os.path.join(os.path.dirname(__file__), "models")
 CROP_MODEL_PATH = os.path.join(MODELS_DIR, "crop_model.pkl")
