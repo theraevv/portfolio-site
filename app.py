@@ -9,7 +9,8 @@ from sklearn.feature_extraction.text import HashingVectorizer
 from flask import Flask, jsonify, request, send_from_directory
 from flask_cors import CORS
 
-app = Flask(__name__, static_folder=".", static_url_path="")
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+app = Flask(__name__, static_folder=None)
 allowed_origins = [
     origin.strip()
     for origin in os.getenv(
@@ -223,7 +224,22 @@ def build_mental_frame(payload, model):
 
 @app.route("/")
 def index():
-    return send_from_directory(".", "index.html")
+    return send_from_directory(BASE_DIR, "index.html")
+
+
+@app.get("/<path:filename>")
+def serve_frontend_asset(filename):
+    # Only expose frontend assets. Do not let Flask's static route publish
+    # Python source, model artifacts, environment files, or repository metadata.
+    allowed_extensions = {
+        ".html", ".css", ".js", ".svg", ".png", ".jpg", ".jpeg",
+        ".webp", ".gif", ".ico", ".woff", ".woff2", ".ttf"
+    }
+    parts = filename.replace("\\", "/").split("/")
+    extension = os.path.splitext(filename)[1].lower()
+    if any(part.startswith(".") for part in parts) or extension not in allowed_extensions:
+        return jsonify({"error": "Not found."}), 404
+    return send_from_directory(BASE_DIR, filename)
 
 
 @app.post("/api/predict")
@@ -254,7 +270,8 @@ def predict_crop():
             for i in top3_indices
         ]
     except Exception as exc:
-        return jsonify({"error": f"Model prediction failed: {str(exc)}"}), 500
+        app.logger.exception("Model prediction failed")
+        return jsonify({"error": "Model prediction failed."}), 500
 
     return jsonify({"label": str(prediction), "results": top3})
 
@@ -292,7 +309,8 @@ def predict_diabetes():
         frame = pd.DataFrame([row], columns=DIABETES_FEATURE_ORDER)
         prediction = diabetes_model.predict(frame)[0]
     except Exception as exc:
-        return jsonify({"error": f"Model prediction failed: {str(exc)}"}), 500
+        app.logger.exception("Model prediction failed")
+        return jsonify({"error": "Model prediction failed."}), 500
 
     if str(prediction) in {"1", "Positive", "positive", "True", "true"}:
         label = "Positive"
@@ -342,7 +360,8 @@ def predict_mental():
         depression = mental_dep_model.predict(frame)[0]
         anxiety = mental_anx_model.predict(frame)[0]
     except Exception as exc:
-        return jsonify({"error": f"Model prediction failed: {str(exc)}"}), 500
+        app.logger.exception("Model prediction failed")
+        return jsonify({"error": "Model prediction failed."}), 500
 
     return jsonify(
         {
@@ -397,7 +416,8 @@ def predict_sentiment():
             response["warning"] = "Using fallback preprocessing because sentiment preprocess module could not be loaded."
         return jsonify(response)
     except Exception as exc:
-        return jsonify({"error": f"Model prediction failed: {str(exc)}"}), 500
+        app.logger.exception("Model prediction failed")
+        return jsonify({"error": "Model prediction failed."}), 500
 
 
 @app.post("/api/predict/spam")
@@ -427,7 +447,8 @@ def predict_spam():
         else:
             prediction = spam_model.predict(model_input)[0]
     except Exception as exc:
-        return jsonify({"error": f"Model prediction failed: {str(exc)}"}), 500
+        app.logger.exception("Model prediction failed")
+        return jsonify({"error": "Model prediction failed."}), 500
 
     result = {"label": str(prediction)}
     if spam_score is not None:
