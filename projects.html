@@ -3,110 +3,41 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Projects page featuring machine learning solutions for real-world problems with clean interfaces and practical outcomes."
-    />
-    <title>Projects | raev portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <meta name="description" content="Projects page featuring machine learning solutions for real-world problems with clean interfaces and practical outcomes." />
+    <title>Projects | Raevfolio</title>
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <div class="grain"></div>
-
+    <div class="grain" aria-hidden="true"></div>
     <header class="site-header">
-      <a href="./index.html" class="brand">raevfolio</a>
-      <nav class="main-nav">
+      <a href="./index.html" class="brand" aria-label="Raevfolio home">RAEV.EXE</a>
+      <nav class="main-nav" aria-label="Main navigation">
         <a href="./index.html">Home</a>
-        <a href="./projects.html">Projects</a>
+        <a href="./projects.html" aria-current="page">Projects</a>
         <a href="./about.html">About</a>
       </nav>
-      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">Light</button>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme">Light mode</button>
     </header>
-
     <main>
       <section class="section hero">
-        <h1>Projects</h1>
-        <p class="lead">
-          ML models built for real-world problems with simple interfaces and
-          practical outcomes.
-        </p>
+        <p class="tag">LEVEL 02 / SELECT A PROJECT</p>
+        <h1>MY<br />PROJECTS</h1>
+        <p class="lead">ML models built for real-world problems with simple interfaces and practical outcomes.</p>
       </section>
-
       <section class="section">
-        <div class="section-head">
-          <h2>Featured Work</h2>
-          <p>Clickable cards with focused, real-world work.</p>
-        </div>
-
+        <div class="section-head"><h2>FEATURED WORK</h2><p>Clickable cards with focused, real-world work.</p></div>
         <div class="cards-grid">
-          <div class="project-card hover-card">
-            <div>
-              <h3 class="card-title">Crop Recommendation</h3>
-              <p class="card-desc">ML model that suggests crops given soil and weather inputs.</p>
-              <small class="card-note">Results are experimental and provided for demonstration only.</small>
-            </div>
-          </div>
-
-          <div class="project-card hover-card">
-            <div>
-              <h3 class="card-title">Early Diabetes Awareness</h3>
-              <p class="card-desc">A lightweight form-based predictor highlighting early warning signs.</p>
-              <small class="card-note">Not medical advice — model outputs are probabilistic.</small>
-            </div>
-          </div>
-
-          <div class="project-card hover-card">
-            <div>
-              <h3 class="card-title">Mental Health Awareness</h3>
-              <p class="card-desc">Screening-style interface to explore mental health indicators.</p>
-              <small class="card-note">For awareness and demonstration purposes only.</small>
-            </div>
-          </div>
-
-          <div class="project-card hover-card">
-            <div>
-              <h3 class="card-title">Spam Detector</h3>
-              <p class="card-desc">NLP-based classifier that flags likely spam messages.</p>
-              <small class="card-note">Predictions are probabilistic and may be incorrect.</small>
-            </div>
-          </div>
-
-          <div class="project-card hover-card">
-            <div>
-              <h3 class="card-title">Sentiment Analysis</h3>
-              <p class="card-desc">Analyze sentiment of text using an NLP model trained on news data.</p>
-              <small class="card-note">Use for exploration; results are not definitive.</small>
-            </div>
-          </div>
-
-          <div class="project-card hover-card">
-            <div>
-              <h3 class="card-title">Stock Viewer</h3>
-              <p class="card-desc">Live Streamlit app for exploring stock data and visualizations.</p>
-              <small class="card-note">Hosted separately as a Streamlit app.</small>
-            </div>
-          </div>
-
-          <a class="project-link-card" href="https://github.com/theraevv" target="_blank" rel="noopener noreferrer">
-            <div>
-              <strong>More projects on GitHub</strong>
-              <small>Browse code, notebooks and additional demos on my GitHub.</small>
-            </div>
-            <span class="pill">View on GitHub</span>
-          </a>
-
+          <div class="project-card hover-card"><div><h3 class="card-title">CROP RECOMMENDATION</h3><p class="card-desc">ML model that suggests crops given soil and weather inputs.</p><small class="card-note">Results are experimental and provided for demonstration only.</small></div></div>
+          <div class="project-card hover-card"><div><h3 class="card-title">EARLY DIABETES AWARENESS</h3><p class="card-desc">A lightweight form-based predictor highlighting early warning signs.</p><small class="card-note">Not medical advice — model outputs are probabilistic.</small></div></div>
+          <div class="project-card hover-card"><div><h3 class="card-title">MENTAL HEALTH AWARENESS</h3><p class="card-desc">Screening-style interface to explore mental health indicators.</p><small class="card-note">For awareness and demonstration purposes only.</small></div></div>
+          <div class="project-card hover-card"><div><h3 class="card-title">SPAM DETECTOR</h3><p class="card-desc">NLP-based classifier that flags likely spam messages.</p><small class="card-note">Predictions are probabilistic and may be incorrect.</small></div></div>
+          <div class="project-card hover-card"><div><h3 class="card-title">SENTIMENT ANALYSIS</h3><p class="card-desc">Analyze sentiment of text using an NLP model trained on news data.</p><small class="card-note">Use for exploration; results are not definitive.</small></div></div>
+          <div class="project-card hover-card"><div><h3 class="card-title">STOCK VIEWER</h3><p class="card-desc">Live Streamlit app for exploring stock data and visualizations.</p><small class="card-note">Hosted separately as a Streamlit app.</small></div></div>
+          <a class="project-link-card" href="https://github.com/theraevv" target="_blank" rel="noopener noreferrer"><div><strong>MORE PROJECTS ON GITHUB</strong><small>Browse code, notebooks and additional demos on my GitHub.</small></div><span class="pill">VIEW ON GITHUB ↗</span></a>
         </div>
       </section>
     </main>
-
-    <footer class="site-footer">© <span id="year"></span> raevfolio</footer>
-
+    <footer class="site-footer">© <span id="year"></span> RAEV.EXE · END OF LEVEL</footer>
     <script src="./script.js"></script>
   </body>
 </html>
