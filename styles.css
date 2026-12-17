@@ -1,19 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Mono:wght@400;700&display=swap');
 
 :root {
-  color-scheme: dark;
-  --bg: #10131d;
-  --surface: #191f2d;
-  --surface-2: #222b3b;
-  --line: #53627a;
-  --text: #f4f1df;
-  --muted: #a8b2c4;
-  --accent: #c8f169;
-  --accent-2: #79d9cf;
-  --shadow: #070910;
-  --pixel: 4px;
-}
-body.light {
   color-scheme: light;
   --bg: #f4f0df;
   --surface: #fffbea;
@@ -24,6 +11,19 @@ body.light {
   --accent: #577b19;
   --accent-2: #237f79;
   --shadow: #c9c2ae;
+  --pixel: 4px;
+}
+body:not(.light) {
+  color-scheme: dark;
+  --bg: #10131d;
+  --surface: #191f2d;
+  --surface-2: #222b3b;
+  --line: #53627a;
+  --text: #f4f1df;
+  --muted: #a8b2c4;
+  --accent: #c8f169;
+  --accent-2: #79d9cf;
+  --shadow: #070910;
 }
 *,*::before,*::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
