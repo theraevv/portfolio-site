@@ -53,6 +53,8 @@ main { width: min(1080px, calc(100% - 2rem)); margin: 0 auto; padding-bottom: 3r
 .section { padding: clamp(2.7rem, 6vw, 5rem) 0; }
 .hero { min-height: min(76vh, 760px); display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 1.2rem; position: relative; }
 .hero::before { content: "PLAYER 01  /  PORTFOLIO"; color: var(--accent-2); font-size: 10px; letter-spacing: .14em; font-weight: 700; }
+.hero--compact { min-height: auto; padding-bottom: 1rem; }
+.hero--compact::before { content: none; }
 .hero h1 { max-width: 900px; margin: 0; font: clamp(24px, 5.5vw, 52px)/1.55 "Press Start 2P", monospace; letter-spacing: -.07em; text-shadow: 4px 4px 0 var(--shadow); }
 .hero h1::after { content: "▌"; color: var(--accent); animation: blink 1s steps(2,start) infinite; }
 @keyframes blink { to { visibility: hidden; } }
@@ -68,6 +70,31 @@ main { width: min(1080px, calc(100% - 2rem)); margin: 0 auto; padding-bottom: 3r
   border: 2px solid var(--line); border-radius: 0; background: var(--surface); box-shadow: 5px 5px 0 var(--shadow);
 }
 .project-card { overflow: hidden; }
+.project-section { padding-block: 2rem; }
+.project-summary {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem;
+}
+.project-summary .card-title { font-size: 12px; text-transform: uppercase; }
+.project-summary .card-desc { flex: 1; font-size: 14px; }
+.project-stack { margin: 0 0 .65rem; color: var(--accent-2); font-size: 11px; }
+.project-actions { display: flex; flex-wrap: wrap; gap: .5rem .8rem; }
+.project-summary .project-actions { margin-top: 1rem; }
+.project-actions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .4rem .65rem;
+  border: 1px solid var(--line);
+  color: var(--accent);
+  font-size: 12px;
+  text-underline-offset: .2em;
+}
+.project-actions a:hover { border-color: var(--accent); }
+.project-list { margin: 0 0 1rem; padding-left: 1.25rem; color: var(--muted); font-size: 14px; }
+.project-list li + li { margin-top: .5rem; }
+.project-list a, .text-link { color: var(--accent-2); text-underline-offset: .2em; }
 .hover-card { padding: 1.2rem; display: flex; justify-content: space-between; align-items: flex-start; min-height: 160px; transition: transform .15s,border-color .15s; }
 .hover-card:hover { transform: translate(-3px,-3px); border-color: var(--accent); box-shadow: 8px 8px 0 var(--shadow); }
 .hover-card div { max-width: 100%; }
@@ -113,6 +140,7 @@ main { width: min(1080px, calc(100% - 2rem)); margin: 0 auto; padding-bottom: 3r
   .main-nav a { font-size: 11px; }
   .theme-toggle { margin-left: auto; }
   .hero { min-height: 65vh; }
+  .hero--compact { min-height: auto; }
   .hero h1 { font-size: clamp(20px,7vw,34px); }
   .project-link-card { align-items: flex-start; flex-direction: column; }
 }
