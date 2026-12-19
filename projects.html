@@ -19,22 +19,56 @@
       <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme">Light mode</button>
     </header>
     <main>
-      <section class="section hero">
-        <p class="tag">LEVEL 02 / SELECT A PROJECT</p>
-        <h1>MY<br />PROJECTS</h1>
-        <p class="lead">ML models built for real-world problems with simple interfaces and practical outcomes.</p>
+      <section class="section hero hero--compact">
+        <h1>PROJECTS</h1>
+        <p class="lead">Machine learning notebooks, interactive dashboards, and web apps.</p>
       </section>
-      <section class="section">
-        <div class="section-head"><h2>FEATURED WORK</h2><p>Clickable cards with focused, real-world work.</p></div>
+      <section class="section project-section" aria-labelledby="featured-work">
+        <div class="section-head"><h2 id="featured-work">FEATURED WORK</h2></div>
         <div class="cards-grid">
-          <div class="project-card hover-card"><div><h3 class="card-title">CROP RECOMMENDATION</h3><p class="card-desc">ML model that suggests crops given soil and weather inputs.</p><small class="card-note">Results are experimental and provided for demonstration only.</small></div></div>
-          <div class="project-card hover-card"><div><h3 class="card-title">EARLY DIABETES AWARENESS</h3><p class="card-desc">A lightweight form-based predictor highlighting early warning signs.</p><small class="card-note">Not medical advice — model outputs are probabilistic.</small></div></div>
-          <div class="project-card hover-card"><div><h3 class="card-title">MENTAL HEALTH AWARENESS</h3><p class="card-desc">Screening-style interface to explore mental health indicators.</p><small class="card-note">For awareness and demonstration purposes only.</small></div></div>
-          <div class="project-card hover-card"><div><h3 class="card-title">SPAM DETECTOR</h3><p class="card-desc">NLP-based classifier that flags likely spam messages.</p><small class="card-note">Predictions are probabilistic and may be incorrect.</small></div></div>
-          <div class="project-card hover-card"><div><h3 class="card-title">SENTIMENT ANALYSIS</h3><p class="card-desc">Analyze sentiment of text using an NLP model trained on news data.</p><small class="card-note">Use for exploration; results are not definitive.</small></div></div>
-          <div class="project-card hover-card"><div><h3 class="card-title">STOCK VIEWER</h3><p class="card-desc">Live Streamlit app for exploring stock data and visualizations.</p><small class="card-note">Hosted separately as a Streamlit app.</small></div></div>
-          <a class="project-link-card" href="https://github.com/theraevv" target="_blank" rel="noopener noreferrer"><div><strong>MORE PROJECTS ON GITHUB</strong><small>Browse code, notebooks and additional demos on my GitHub.</small></div><span class="pill">VIEW ON GITHUB ↗</span></a>
+          <article class="project-card project-summary">
+            <p class="project-stack">Next.js · TypeScript · Supabase</p>
+            <h3 class="card-title">Epong’s Bakery</h3>
+            <p class="card-desc">A bilingual storefront for a local bakery, with a product catalog customers can browse and a dashboard the owner can use to update products and photos.</p>
+            <div class="project-actions">
+              <a href="https://epongs-bakery.vercel.app/">Visit bakery site</a>
+              <a href="https://github.com/theraevv/epongs-bakery">View bakery source</a>
+            </div>
+          </article>
+          <article class="project-card project-summary">
+            <p class="project-stack">Python · scikit-learn · Random Forest</p>
+            <h3 class="card-title">Crop Recommendation</h3>
+            <p class="card-desc">An experimental classifier that suggests crops using soil nutrients, pH, temperature, humidity, and rainfall.</p>
+            <div class="project-actions">
+              <a href="https://github.com/theraevv/Machine-Learning-Projects/blob/main/Crop%20Recomendation/index.ipynb">View crop notebook</a>
+            </div>
+          </article>
+          <article class="project-card project-summary">
+            <p class="project-stack">Python · scikit-learn · TF-IDF</p>
+            <h3 class="card-title">News Sentiment Analysis</h3>
+            <p class="card-desc">An NLP project that preprocesses news text and classifies it as positive, neutral, or negative.</p>
+            <div class="project-actions">
+              <a href="https://github.com/theraevv/Machine-Learning-Projects/blob/main/Sentiment%20Analysis/index.ipynb">View sentiment notebook</a>
+            </div>
+          </article>
+          <article class="project-card project-summary">
+            <p class="project-stack">Python · Streamlit · yfinance</p>
+            <h3 class="card-title">Stock Viewer</h3>
+            <p class="card-desc">A Streamlit dashboard for exploring and plotting historical stock closing prices.</p>
+            <div class="project-actions">
+              <a href="https://github.com/theraevv/portfolio-site/blob/main/stock_viewer.py">View dashboard source</a>
+            </div>
+          </article>
         </div>
+      </section>
+      <section class="section project-section" aria-labelledby="more-experiments">
+        <div class="section-head"><h2 id="more-experiments">MORE EXPERIMENTS</h2></div>
+        <ul class="project-list">
+          <li><a href="https://github.com/theraevv/Machine-Learning-Projects/tree/main/Spam">Spam detection</a> · Text classification experiments for email and messages.</li>
+          <li><a href="https://github.com/theraevv/Machine-Learning-Projects/tree/main/Thesis">FAQ chatbot research</a> · Thesis notebooks exploring text similarity with TF-IDF.</li>
+          <li><a href="https://github.com/theraevv/portfolio-site/blob/main/app.py">Health awareness prototypes</a> · Educational classifier experiments for diabetes and mental health awareness.</li>
+        </ul>
+        <a class="text-link" href="https://github.com/theraevv">Browse more on GitHub</a>
       </section>
     </main>
     <footer class="site-footer">© <span id="year"></span> RAEV.EXE · END OF LEVEL</footer>
