@@ -1,15 +1,20 @@
-# Models Directory
+# Raevfolio
 
-Place all `.pkl` model files in this folder for deployment:
+A portfolio of data analytics and applied machine learning projects. Visit the [live site](https://portfolio-site-gold-xi.vercel.app) for the home, projects, and about pages.
 
-| File | Source |
-|------|--------|
-| `crop_model.pkl` | `C:\Projects\Websites\Crop Reco\Models\random_forest_model.pkl` |
-| `diabetes_model.pkl` | `C:\Projects\Websites\Earlt Stage of diabetes\model\best_rf.pkl` |
-| `mental_burn_model.pkl` | `C:\Projects\Websites\Mental Health\Model\random_forest_model_burn.pkl` |
-| `mental_dep_model.pkl` | `C:\Projects\Websites\Mental Health\Model\random_forest_model_dep.pkl` |
-| `mental_anx_model.pkl` | `C:\Projects\Websites\Mental Health\Model\random_forest_model_anx.pkl` |
-| `spam_model.pkl` | `C:\Projects\NLP\SpamHam\model.pkl` |
+## Repository map
 
-These files are ignored by Git (see `.gitignore`). Upload them directly to your hosting platform or use Git LFS.
+- Static website: `index.html`, `projects.html`, `about.html`, `styles.css`, and `script.js`.
+- Optional Flask API: `app.py` contains model-backed demo endpoints.
+- Stock viewer: `stock_viewer.py` is a separate Streamlit entry point.
+- Hosting options: [DEPLOYMENT.md](DEPLOYMENT.md).
 
+## Run locally
+
+Serve the static pages with `python -m http.server 8000`, then open `http://localhost:8000`.
+
+To run the Flask API, install `requirements.txt` and run `python app.py`. Model-backed endpoints require the corresponding files in `models/`, which are ignored by Git. Check the model paths in `app.py` for the demo you want to run.
+
+## Deployment status
+
+The current Vercel configuration serves the static pages. Flask and model files are not included in that static deployment, so prediction features require a separate backend and a matching `API_BASE` in `config.js`. See [DEPLOYMENT.md](DEPLOYMENT.md) for setup notes.
