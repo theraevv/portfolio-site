@@ -13,7 +13,7 @@ A portfolio of data analytics and applied machine learning projects. Visit the [
 
 Serve the static pages with `python -m http.server 8000`, then open `http://localhost:8000`.
 
-To run the Flask API, install `requirements.txt` and run `python app.py`. Model-backed endpoints require the corresponding files in `models/`, which are ignored by Git. Check the model paths in `app.py` for the demo you want to run.
+To run the Flask API, install `requirements.txt` and run `python app.py`. Model-backed endpoints use the serialized files in `models/`, which are tracked in this repository. Check the model paths in `app.py` for the demo you want to run.
 
 ## Deployment status
 
