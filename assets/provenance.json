@@ -25,6 +25,14 @@
       "background": "Transparent alpha verified. CSS supplies the warm hero color treatment.",
       "generator": "image_gen built-in tool",
       "date": "2026-12-23"
+    },
+    "raev-portrait-motion.png": {
+      "source": "Derived from the owner-supplied portrait cutout raev-portrait.png.",
+      "edit": "Built-in imagegen targeted edit: horizontal camera-style motion blur and subtle ghost trails on head, hair, face and ears only; tapered at neck. Body, clothing and pose requested preserved sharp.",
+      "background": "Transparent alpha verified.",
+      "effect": "Static photographic motion blur, not animation.",
+      "generator": "image_gen built-in tool",
+      "date": "2026-12-23"
     }
   }
 }

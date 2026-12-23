@@ -192,6 +192,13 @@
       "offset": "5px",
       "heroException": "Home header controls and hero links use outline-color:#fff9f4 in both themes.",
       "homeThemeToggle": "color:#fff9f4"
+    },
+    "heroPortraitTreatment": {
+      "asset": "assets/raev-portrait-motion.png",
+      "effect": "static horizontal head-only motion blur",
+      "sharp": "body and clothing",
+      "sourceAsset": "assets/raev-portrait.png",
+      "provenance": "assets/raev-portrait-motion.png.json"
     }
   },
   "components": [
