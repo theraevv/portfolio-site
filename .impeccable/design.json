@@ -205,6 +205,17 @@
       "margin": "0",
       "bodyBackground": "var(--canvas)",
       "description": "No exterior orange frame at any breakpoint; the warm gradient is confined to the hero."
+    },
+    "contactNavigation": {
+      "destination": "about.html#contact",
+      "motion": "native smooth scroll after cross-page load, direct same-page scroll",
+      "reducedMotion": "instant",
+      "fallback": "native fragment link without JavaScript",
+      "focus": "contact section, preventScroll:true",
+      "contacts": [
+        "email",
+        "LinkedIn"
+      ]
     }
   },
   "components": [
