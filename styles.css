@@ -112,8 +112,8 @@ summary:hover { color:var(--accent); }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
 
 /* The user-supplied pixel reference sets typography, scale, and palette. */
-:root { color-scheme:dark; --bg:#181818; --surface:#232323; --surface-2:#303030; --line:#888888; --text:#f4efdf; --muted:#c8c4bc; --accent:#c0a8ff; --accent-2:#ff92d1; --button-text:#171025; --display:'Pixelify Sans',monospace; --body:'VT323',monospace; }
-body.light { color-scheme:light; --bg:#c3b091; --surface:#ded2b9; --surface-2:#d8c5ba; --line:#786c58; --text:#1c1915; --muted:#4b4238; --accent:#391dc4; --accent-2:#79224c; --button-text:#ffffff; }
+:root { color-scheme:dark; --bg:#181818; --surface:#232323; --surface-2:#303030; --line:#888888; --text:#ffffff; --muted:#ffffff; --accent:#c0a8ff; --accent-2:#ff92d1; --button-text:#171025; --display:'Pixelify Sans',monospace; --body:'VT323',monospace; }
+body.light { color-scheme:light; --bg:#e0d6bf; --surface:#ece4d3; --surface-2:#d5c7ac; --line:#88795f; --text:#ffffff; --muted:#ffffff; --accent:#391dc4; --accent-2:#79224c; --button-text:#ffffff; }
 body { font-size:25px; line-height:1.35; }
 .site-header { margin:0 auto; max-width:1440px; padding:1.2rem max(1.5rem,calc((100% - 1180px)/2)); border-bottom:0; }
 .brand { font:700 28px/1.2 var(--display); color:var(--text); }
@@ -169,3 +169,15 @@ body { font-size:25px; line-height:1.35; }
 @media(max-width:680px) { .site-header { padding:1rem; gap:.25rem 1rem; } .brand { font-size:25px; } .theme-toggle { font-size:22px; } .main-nav a { font-size:25px; } .hero { padding-top:2.5rem; } .hero h1 { font-size:10.3vw; line-height:1; } .hero-subtitle { font-size:6.3vw; margin-top:.75rem; } .hero .intro { font-size:25px; margin-top:1.5rem; } .hero .lead { font-size:24px; } .project-select { margin-top:3rem; grid-template-columns:1fr; } .select-head { display:block; } .select-head>span { display:none; } .selection-link { padding-block:1rem; border-top:0; } .selection-link:first-of-type { border-top:2px solid var(--accent); } .selection-link>span { font-size:27px; } .selection-all { justify-self:start; } .project-body { grid-template-columns:1fr; } .project-links { justify-content:flex-start; } .filter-group button { font-size:21px; padding:.5rem .75rem; } .project-meta { gap:.3rem .85rem; } .project-entry { padding-block:2rem; } .project-body h2 { font-size:32px; } .hero--compact .lead { font-size:25px; } .intro { font-size:26px; } }
 
 
+
+
+/* Lighter khaki and white pixel lettering, requested by the portfolio owner. */
+body.light { text-shadow:-1px -1px 0 #544733,1px -1px 0 #544733,-1px 1px 0 #544733,1px 1px 0 #544733; }
+.brand,.main-nav a:hover,.main-nav a[aria-current='page'],.hero h1,.hero--compact h1,.text-link,.selection-all,.practice-list a,.skills-list a,.project-links a,.project-meta,.project-body .project-stack,.footer-brand,.search-group button { color:var(--text); }
+.main-nav a[aria-current='page'] { text-decoration-color:var(--accent); }
+.cta,.filter-group button[aria-pressed='true'] { background:#4b3494; border-color:#4b3494; color:#ffffff; }
+body.light .cta,body.light .filter-group button[aria-pressed='true'] { background:#391dc4; border-color:#391dc4; }
+.hero-actions .cta,body.light .hero-actions .cta { background:#fa4eb2; border-color:#fa4eb2; color:#ffffff; text-shadow:-1px -1px 0 #544733,1px -1px 0 #544733,-1px 1px 0 #544733,1px 1px 0 #544733; }
+.cta:hover,.hero-actions .cta:hover,body.light .cta:hover { background:#302447; border-color:#302447; color:#ffffff; }
+::selection { background:#391dc4; color:#ffffff; text-shadow:none; }
+body.light button,body.light input,body.light input::placeholder { text-shadow:inherit; }

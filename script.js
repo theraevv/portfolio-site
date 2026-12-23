@@ -13,7 +13,7 @@
       toggle.textContent = light ? 'Dark mode' : 'Light mode';
       toggle.setAttribute('aria-label', light ? 'Switch to dark mode' : 'Switch to light mode');
     }
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', light ? '#c3b091' : '#181818');
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', light ? '#e0d6bf' : '#181818');
   }
   applyTheme(saved === 'light' || saved === 'dark' ? saved : 'light');
   if (toggle) {

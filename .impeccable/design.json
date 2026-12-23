@@ -27,12 +27,12 @@
       "text": {
         "role": "neutral",
         "displayName": "Dark Foreground",
-        "canonical": "#f4efdf"
+        "canonical": "#ffffff"
       },
       "muted": {
         "role": "neutral",
         "displayName": "Dark Supporting Text",
-        "canonical": "#c8c4bc"
+        "canonical": "#ffffff"
       },
       "accent": {
         "role": "accent",
@@ -52,32 +52,32 @@
       "light-bg": {
         "role": "neutral",
         "displayName": "Khaki Canvas",
-        "canonical": "#c3b091"
+        "canonical": "#e0d6bf"
       },
       "light-surface": {
         "role": "neutral",
         "displayName": "Khaki Surface",
-        "canonical": "#ded2b9"
+        "canonical": "#ece4d3"
       },
       "light-surface-2": {
         "role": "neutral",
         "displayName": "Muted Rose Surface",
-        "canonical": "#d8c5ba"
+        "canonical": "#d5c7ac"
       },
       "light-line": {
         "role": "neutral",
         "displayName": "Light Separator",
-        "canonical": "#786c58"
+        "canonical": "#88795f"
       },
       "light-text": {
         "role": "neutral",
         "displayName": "Light Foreground",
-        "canonical": "#1c1915"
+        "canonical": "#ffffff"
       },
       "light-muted": {
         "role": "neutral",
         "displayName": "Light Supporting Text",
-        "canonical": "#4b4238"
+        "canonical": "#ffffff"
       },
       "light-accent": {
         "role": "accent",
@@ -167,7 +167,17 @@
       "note": "Valid persisted choice wins; storage failure does not prevent theme use."
     },
     "rampProvenance": "Synthesized HSL panel ramps with reduced saturation at ends; canonical values come from final CSS overrides. Ramps are metadata, not additional implemented CSS tokens.",
-    "snippetNotes": "Snippets use the real CSS custom-property names with literal light-theme fallbacks. Active selectors retain incumbent appearance; source has no distinct pressed treatment. Font availability uses embedded site faces when present and monospace fallback otherwise."
+    "snippetNotes": "Snippets use the real CSS custom-property names with literal light-theme fallbacks. Active selectors retain incumbent appearance; source has no distinct pressed treatment. Font availability uses embedded site faces when present and monospace fallback otherwise.",
+    "ownerWhiteLettering": {
+      "lightCanvas": "#e0d6bf",
+      "darkCanvas": "#181818",
+      "text": "#ffffff",
+      "lightTextKeyline": "1px #544733",
+      "primaryLight": "#391dc4",
+      "primaryDark": "#4b3494",
+      "hoverFill": "#302447",
+      "note": "White lettering is owner-directed; light-theme legibility uses a dark glyph keyline rather than claiming white-to-background AA contrast."
+    }
   },
   "components": [
     {
@@ -176,7 +186,7 @@
       "refersTo": "button-primary",
       "description": "Solid contact and project action.",
       "html": "<a class=\"ds-cta\" href=\"#contact\">Email Raev</a>",
-      "css": ".ds-cta{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;display:inline-flex;justify-content:center;align-items:center;min-height:50px;padding:.85rem 1.5rem;background:var(--accent,#391dc4);color:var(--button-text,#ffffff);font-weight:700;line-height:1.1;text-decoration:none;border:2px solid var(--accent,#391dc4)}.ds-cta:hover{background:var(--bg,#c3b091);color:var(--accent,#391dc4)}.ds-cta:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-cta:active{font-weight:700}"
+      "css": ".ds-cta{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;display:inline-flex;justify-content:center;align-items:center;min-height:50px;padding:.85rem 1.5rem;background:var(--accent,#391dc4);color:var(--button-text,#ffffff);font-weight:700;line-height:1.1;text-decoration:none;border:2px solid var(--accent,#391dc4)}.ds-cta:hover{background:var(--bg,#e0d6bf);color:var(--accent,#391dc4)}.ds-cta:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-cta:active{font-weight:700}"
     },
     {
       "name": "Hero Action",
@@ -184,7 +194,7 @@
       "refersTo": "button-hero",
       "description": "Pink homepage project action.",
       "html": "<a class=\"ds-hero-cta\" href=\"#projects\">Explore projects</a>",
-      "css": ".ds-hero-cta{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:.85rem 1.5rem;background:#fa4eb2;border:2px solid #fa4eb2;color:#26116b;font-weight:700;line-height:1.1;text-decoration:none}.ds-hero-cta:hover{background:var(--bg,#c3b091);color:var(--accent,#391dc4)}.ds-hero-cta:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-hero-cta:active{font-weight:700}"
+      "css": ".ds-hero-cta{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:.85rem 1.5rem;background:#fa4eb2;border:2px solid #fa4eb2;color:#26116b;font-weight:700;line-height:1.1;text-decoration:none}.ds-hero-cta:hover{background:var(--bg,#e0d6bf);color:var(--accent,#391dc4)}.ds-hero-cta:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-hero-cta:active{font-weight:700}"
     },
     {
       "name": "Text Link",
@@ -198,14 +208,14 @@
       "kind": "button",
       "description": "Mode-switching underlined text control.",
       "html": "<button class=\"ds-theme\" type=\"button\" aria-label=\"Switch to dark mode\">Dark mode</button>",
-      "css": ".ds-theme{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;font-size:23px;min-height:44px;padding:.5rem 0 .5rem 1rem;border:0;background:transparent;color:var(--text,#1c1915);text-decoration:underline;text-underline-offset:.2em;cursor:pointer}.ds-theme:hover{border-color:var(--accent,#391dc4)}.ds-theme:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-theme:active{background:transparent}"
+      "css": ".ds-theme{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;font-size:23px;min-height:44px;padding:.5rem 0 .5rem 1rem;border:0;background:transparent;color:var(--text,#ffffff);text-decoration:underline;text-underline-offset:.2em;cursor:pointer}.ds-theme:hover{border-color:var(--accent,#391dc4)}.ds-theme:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-theme:active{background:transparent}"
     },
     {
       "name": "Navigation",
       "kind": "nav",
       "description": "Current page indicated with text and underline.",
       "html": "<nav class=\"ds-nav\" aria-label=\"Main navigation\"><a href=\"#home\">Home</a><a href=\"#projects\" aria-current=\"page\">Projects</a><a href=\"#about\">About</a></nav>",
-      "css": ".ds-nav{display:flex;align-items:center;gap:2rem}.ds-nav a{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;display:inline-flex;align-items:center;min-height:44px;font-size:27px;color:var(--muted,#4b4238);text-decoration:none}.ds-nav a:hover,.ds-nav a[aria-current='page']{color:var(--accent,#391dc4)}.ds-nav a[aria-current='page']{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.6em}.ds-nav a:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-nav a:active{color:var(--accent,#391dc4)}"
+      "css": ".ds-nav{display:flex;align-items:center;gap:2rem}.ds-nav a{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;display:inline-flex;align-items:center;min-height:44px;font-size:27px;color:var(--muted,#ffffff);text-decoration:none}.ds-nav a:hover,.ds-nav a[aria-current='page']{color:var(--accent,#391dc4)}.ds-nav a[aria-current='page']{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.6em}.ds-nav a:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-nav a:active{color:var(--accent,#391dc4)}"
     },
     {
       "name": "Category Filter",
@@ -213,7 +223,7 @@
       "refersTo": "filter",
       "description": "Unselected category button.",
       "html": "<button class=\"ds-filter\" type=\"button\" aria-pressed=\"false\">Data analytics</button>",
-      "css": ".ds-filter{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;min-height:44px;padding:.5rem 1rem;font-size:23px;color:var(--muted,#4b4238);background:transparent;border:1px solid var(--line,#786c58);cursor:pointer}.ds-filter:hover{border-color:var(--accent,#391dc4)}.ds-filter:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-filter:active{background:transparent}"
+      "css": ".ds-filter{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;min-height:44px;padding:.5rem 1rem;font-size:23px;color:var(--muted,#ffffff);background:transparent;border:1px solid var(--line,#88795f);cursor:pointer}.ds-filter:hover{border-color:var(--accent,#391dc4)}.ds-filter:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-filter:active{background:transparent}"
     },
     {
       "name": "Selected Category Filter",
@@ -229,7 +239,7 @@
       "refersTo": "search",
       "description": "Visible label with square search field.",
       "html": "<label class=\"ds-label\" for=\"ds-search\">Find a project</label><input class=\"ds-search\" id=\"ds-search\" type=\"search\" placeholder=\"Search name, tool, or topic\">",
-      "css": ".ds-label{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;color:var(--text,#1c1915);display:block}.ds-search{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;width:100%;max-width:420px;min-height:46px;padding:.6rem .85rem;font-size:24px;border:1px solid var(--line,#786c58);background:var(--surface,#ded2b9);color:var(--text,#1c1915);caret-color:var(--accent,#391dc4);border-radius:0}.ds-search::placeholder{color:var(--muted,#4b4238);opacity:1}.ds-search:hover{border-color:var(--line,#786c58)}.ds-search:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-search:active{background:var(--surface,#ded2b9)}"
+      "css": ".ds-label{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;color:var(--text,#ffffff);display:block}.ds-search{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;width:100%;max-width:420px;min-height:46px;padding:.6rem .85rem;font-size:24px;border:1px solid var(--line,#88795f);background:var(--surface,#ece4d3);color:var(--text,#ffffff);caret-color:var(--accent,#391dc4);border-radius:0}.ds-search::placeholder{color:var(--muted,#ffffff);opacity:1}.ds-search:hover{border-color:var(--line,#88795f)}.ds-search:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-search:active{background:var(--surface,#ece4d3)}"
     },
     {
       "name": "Native Project Disclosure",
@@ -237,14 +247,14 @@
       "refersTo": "disclosure",
       "description": "Keyboard-operable details panel.",
       "html": "<details class=\"ds-details\"><summary>Project details<span class=\"ds-sr\">: Touchline</span></summary><div class=\"ds-copy\"><p>Explores team form, matchups, and model predictions.</p></div></details>",
-      "css": ".ds-details{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;margin-top:.5rem;color:var(--text,#1c1915)}.ds-details summary{width:fit-content;min-height:44px;padding:.5rem .25rem .5rem 0;font-size:22px;cursor:pointer}.ds-details summary:hover{color:var(--accent,#391dc4)}.ds-details summary:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-details summary:active{cursor:pointer}.ds-copy{margin-top:.5rem;padding:1rem 1.5rem;max-width:78ch;background:var(--surface,#ded2b9);color:var(--muted,#4b4238);font-size:24px}.ds-copy p{margin:0}.ds-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}"
+      "css": ".ds-details{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;margin-top:.5rem;color:var(--text,#ffffff)}.ds-details summary{width:fit-content;min-height:44px;padding:.5rem .25rem .5rem 0;font-size:22px;cursor:pointer}.ds-details summary:hover{color:var(--accent,#391dc4)}.ds-details summary:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-details summary:active{cursor:pointer}.ds-copy{margin-top:.5rem;padding:1rem 1.5rem;max-width:78ch;background:var(--surface,#ece4d3);color:var(--muted,#ffffff);font-size:24px}.ds-copy p{margin:0}.ds-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}"
     },
     {
       "name": "Project Choice",
       "kind": "card",
       "description": "Linked title, category, and inline arrow.",
       "html": "<a class=\"ds-choice\" href=\"#touchline\"><span>Touchline</span><small>Machine learning</small><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14m-6-6 6 6-6 6\"/></svg></a>",
-      "css": ".ds-choice{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;display:grid;grid-template-columns:1fr 24px;gap:.35rem 1rem;padding:1.25rem 0;border-top:2px solid var(--accent,#391dc4);border-bottom:1px solid var(--line,#786c58);color:var(--text,#1c1915);text-decoration:none}.ds-choice>span{font:500 27px/1.15 var(--display,'Pixelify Sans',monospace)}.ds-choice small{grid-row:2;font-size:22px;color:var(--muted,#4b4238)}.ds-choice svg{grid-column:2;grid-row:1/3;width:24px;height:24px;align-self:center;fill:none;stroke:var(--accent,#391dc4);stroke-width:1.5}.ds-choice:hover{background:var(--surface-2,#d8c5ba);color:var(--accent,#391dc4)}.ds-choice:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;outline-offset:-6px}.ds-choice:active{border-top-color:var(--accent,#391dc4)}"
+      "css": ".ds-choice{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;display:grid;grid-template-columns:1fr 24px;gap:.35rem 1rem;padding:1.25rem 0;border-top:2px solid var(--accent,#391dc4);border-bottom:1px solid var(--line,#88795f);color:var(--text,#ffffff);text-decoration:none}.ds-choice>span{font:500 27px/1.15 var(--display,'Pixelify Sans',monospace)}.ds-choice small{grid-row:2;font-size:22px;color:var(--muted,#ffffff)}.ds-choice svg{grid-column:2;grid-row:1/3;width:24px;height:24px;align-self:center;fill:none;stroke:var(--accent,#391dc4);stroke-width:1.5}.ds-choice:hover{background:var(--surface-2,#d5c7ac);color:var(--accent,#391dc4)}.ds-choice:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;outline-offset:-6px}.ds-choice:active{border-top-color:var(--accent,#391dc4)}"
     }
   ],
   "narrative": {

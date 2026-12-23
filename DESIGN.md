@@ -6,17 +6,17 @@ colors:
   surface: "#232323"
   surface-2: "#303030"
   line: "#888888"
-  text: "#f4efdf"
-  muted: "#c8c4bc"
+  text: "#ffffff"
+  muted: "#ffffff"
   accent: "#c0a8ff"
   accent-2: "#ff92d1"
   button-text: "#171025"
-  light-bg: "#c3b091"
-  light-surface: "#ded2b9"
-  light-surface-2: "#d8c5ba"
-  light-line: "#786c58"
-  light-text: "#1c1915"
-  light-muted: "#4b4238"
+  light-bg: "#e0d6bf"
+  light-surface: "#ece4d3"
+  light-surface-2: "#d5c7ac"
+  light-line: "#88795f"
+  light-text: "#ffffff"
+  light-muted: "#ffffff"
   light-accent: "#391dc4"
   light-accent-2: "#79224c"
   light-button-text: "#ffffff"
@@ -196,3 +196,9 @@ Accessibility and progressive enhancement are structural: skip-to-content naviga
 - **Don't** turn the project library into a dense dashboard or hide its core content behind JavaScript.
 - **Don't** invent accuracy scores, hosted demos, project results, or links to private repositories.
 
+
+### Owner-requested white lettering
+
+The light canvas is pale khaki (#e0d6bf), with white primary and supporting lettering in both themes. Headings, links, labels, and navigation use white; blue and pink remain on button fills, rules, focus indicators, and arrows. Light-theme lettering uses a crisp 1px dark keyline (#544733) so the glyphs remain legible against pale surfaces. This is an intentional owner-directed treatment; raw white-to-canvas contrast alone does not meet AA. Dark mode keeps its #181818 canvas and white lettering.
+
+Primary actions and selected filters use #391dc4 in light mode and #4b3494 in dark mode, both with white text. The hero action remains pink, with white keylined text. Hover fills use #302447 with white text. Selection uses blue with white text and no shadow.

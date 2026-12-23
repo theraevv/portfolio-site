@@ -7,7 +7,7 @@ The project library contains 12 distinct projects drawn from the owner's six rep
 ## Design and content
 
 - Pixelify Sans display type and VT323 body type are embedded in `styles.css`, so pixel typography does not depend on a third-party font request. `FONT-LICENSES.txt` retains their SIL Open Font Licenses.
-- Light mode uses a khaki canvas, electric blue, and pink inspired by the supplied visual reference. A persistent charcoal-black dark theme is available; storage-denied environments still work. Without JavaScript, the CSS dark theme and all static content remain available.
+- Light mode uses a pale khaki canvas with white pixel lettering, electric blue, and pink inspired by the supplied visual reference. A persistent charcoal-black dark theme is available; storage-denied environments still work. Without JavaScript, the CSS dark theme and all static content remain available.
 - Edit project descriptions, tools, details, links, and categories in `projects.html`. Keep the homepage project selection and total consistent when adding or removing entries.
 - `PRODUCT.md` records scope and content constraints; `DESIGN.md` records the implemented visual system.
 - The portfolio describes notebooks and API prototypes accurately and does not imply that model endpoints run on the static deployment.
