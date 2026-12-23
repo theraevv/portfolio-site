@@ -194,11 +194,11 @@
       "homeThemeToggle": "color:#fff9f4"
     },
     "heroPortraitTreatment": {
-      "asset": "assets/raev-portrait-motion.png",
-      "effect": "static horizontal head-only motion blur",
+      "asset": "assets/raev-portrait-motion-strong.png",
+      "effect": "strong static horizontal head blur obscuring facial detail",
       "sharp": "body and clothing",
       "sourceAsset": "assets/raev-portrait.png",
-      "provenance": "assets/raev-portrait-motion.png.json"
+      "provenance": "assets/raev-portrait-motion-strong.png.json"
     }
   },
   "components": [

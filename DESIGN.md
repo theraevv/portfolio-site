@@ -170,4 +170,4 @@ Theme, preview switching, and filters are revealed only after initialization. Wi
 - **Don't** restore the superseded cool default palette or a second active display family.
 - **Don't** add ornamental card shadows, fabricated component variants, or synthetic palette ramps.
 
-The current hero portrait uses `assets/raev-portrait-motion.png`: a static sideways motion-blur treatment confined to the head, with sharp clothing and body. CSS still provides the warm blend and lower fade. The unblurred cutout is retained as the source. This is a photograph treatment rather than automatic UI motion.
+The current hero portrait uses `assets/raev-portrait-motion-strong.png`: a strong static sideways motion-blur treatment obscuring facial detail and confined to the head, with sharp clothing and body. CSS still provides the warm blend and lower fade. The unblurred cutout is retained as the source. This is a photograph treatment rather than automatic UI motion.

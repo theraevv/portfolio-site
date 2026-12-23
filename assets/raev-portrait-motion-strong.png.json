@@ -1,0 +1,8 @@
+{
+  "source": "Derived from the previous motion-blurred portrait of the owner.",
+  "edit": "Built-in imagegen targeted edit: substantially stronger horizontal motion smear and softness across head, hair, ears and face, obscuring eye/nose/mouth detail; transition into neck. Body and clothing requested retained sharp.",
+  "background": "Transparent alpha verified.",
+  "effect": "Static photographic head-blur treatment, not an animation.",
+  "generator": "image_gen built-in tool",
+  "date": "2026-12-23"
+}
