@@ -87,7 +87,7 @@ components:
 
 **Creative North Star: "Warm Portrait Portfolio"**
 
-The user-pinned orange and burgundy reference sets the visual direction: a warm photographic introduction, oversized white type, generous rounded lower corners, and a dark project collection. Raev's own monochrome portrait supplies the identity. The greeting and Data & ML Developer title sit to the left, the portrait occupies the center, and a factual application-development statement sits to the right.
+The user-pinned orange and burgundy reference sets the visual direction: a warm photographic introduction, oversized white type, generous rounded lower corners, and a dark project collection. Raev's own monochrome portrait supplies the identity. The greeting and Data & AI Professional title sit to the left, the portrait occupies the center, and a factual application-development statement sits to the right.
 
 The transparent portrait derivative comes from background extraction of the supplied photograph, preserving the requested identity, pose, hairstyle, and clothing. CSS supplies the warmth, contrast, blend, and lower-edge mask. Real application screenshots carry the project evidence below the introduction. The technology strip names actual repository tools rather than implying client relationships. This explicit reference replacement supersedes the earlier exhibition direction; no catalog seed or automated composition gate is claimed.
 

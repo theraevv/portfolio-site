@@ -9,7 +9,7 @@ web
 Employers and clients evaluating Raev's work, technical approach, and application development.
 
 ## Product Purpose
-Introduce Raev through the user-supplied portrait and clear data/ML focus, then show all twelve projects from the more complete applications through smaller experiments. Visitors can open live work, read public source, inspect approaches and limitations, or contact Raev.
+Introduce Raev through the user-supplied portrait and a role-neutral Data & AI Professional title covering data analytics, machine learning, and AI engineering, then show all twelve projects from the more complete applications through smaller experiments. Visitors can open live work, read public source, inspect approaches and limitations, or contact Raev.
 
 ## Capabilities and Constraints
 Keep three static pages (Home, Projects, About) and the twelve-project order. Public-facing private-project summaries are authorized; private code and private repository URLs stay unpublished. Existing Python apps remain separate from the static portfolio. Native project details work without JavaScript; search, preview switching and the theme control enhance them progressively.
