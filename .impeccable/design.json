@@ -1,296 +1,256 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T14:22:31.046Z",
+  "generatedAt": "2026-12-23T04:17:17.325628+00:00",
   "title": "Design System: Raevfolio",
   "extensions": {
     "colorMeta": {
-      "bg": {
+      "canvas": {
         "role": "neutral",
-        "displayName": "Charcoal Canvas",
-        "canonical": "#181818"
+        "displayName": "Canvas",
+        "canonical": "#edf2f5"
       },
-      "surface": {
+      "paper": {
         "role": "neutral",
-        "displayName": "Charcoal Surface",
-        "canonical": "#232323"
-      },
-      "surface-2": {
-        "role": "neutral",
-        "displayName": "Raised Tone",
-        "canonical": "#303030"
-      },
-      "line": {
-        "role": "neutral",
-        "displayName": "Dark Separator",
-        "canonical": "#888888"
-      },
-      "text": {
-        "role": "neutral",
-        "displayName": "Dark Foreground",
+        "displayName": "Paper",
         "canonical": "#ffffff"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#102c3a"
       },
       "muted": {
         "role": "neutral",
-        "displayName": "Dark Supporting Text",
+        "displayName": "Muted",
+        "canonical": "#4e6570"
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "#b2c4cc"
+      },
+      "action": {
+        "role": "primary",
+        "displayName": "Action",
+        "canonical": "#1b566a"
+      },
+      "action-ink": {
+        "role": "neutral",
+        "displayName": "Action Ink",
         "canonical": "#ffffff"
       },
-      "accent": {
-        "role": "accent",
-        "displayName": "Soft Violet",
-        "canonical": "#c0a8ff"
-      },
-      "accent-2": {
-        "role": "accent",
-        "displayName": "Pixel Pink",
-        "canonical": "#ff92d1"
-      },
-      "button-text": {
+      "frame": {
         "role": "neutral",
-        "displayName": "Dark Button Text",
-        "canonical": "#171025"
+        "displayName": "Frame",
+        "canonical": "#d7e4eb"
       },
-      "light-bg": {
+      "wash": {
         "role": "neutral",
-        "displayName": "Khaki Canvas",
-        "canonical": "#e0d6bf"
+        "displayName": "Wash",
+        "canonical": "#e0ebf0"
       },
-      "light-surface": {
+      "focus": {
         "role": "neutral",
-        "displayName": "Khaki Surface",
-        "canonical": "#ece4d3"
+        "displayName": "Focus",
+        "canonical": "#805000"
       },
-      "light-surface-2": {
+      "honey": {
         "role": "neutral",
-        "displayName": "Muted Rose Surface",
-        "canonical": "#d5c7ac"
+        "displayName": "Honey",
+        "canonical": "#e4b66a"
       },
-      "light-line": {
+      "dark-canvas": {
         "role": "neutral",
-        "displayName": "Light Separator",
-        "canonical": "#88795f"
+        "displayName": "Dark Canvas",
+        "canonical": "#171b1e"
       },
-      "light-text": {
+      "dark-paper": {
         "role": "neutral",
-        "displayName": "Light Foreground",
-        "canonical": "#ffffff"
+        "displayName": "Dark Paper",
+        "canonical": "#242b2f"
       },
-      "light-muted": {
+      "dark-ink": {
         "role": "neutral",
-        "displayName": "Light Supporting Text",
-        "canonical": "#ffffff"
+        "displayName": "Dark Ink",
+        "canonical": "#eef4f6"
       },
-      "light-accent": {
-        "role": "accent",
-        "displayName": "Electric Blue",
-        "canonical": "#391dc4"
-      },
-      "light-accent-2": {
-        "role": "accent",
-        "displayName": "Deep Berry",
-        "canonical": "#79224c"
-      },
-      "light-button-text": {
+      "dark-muted": {
         "role": "neutral",
-        "displayName": "Light Button Text",
-        "canonical": "#ffffff"
+        "displayName": "Dark Muted",
+        "canonical": "#b3c2ca"
       },
-      "hero-action-bg": {
-        "role": "accent",
-        "displayName": "Hot Pink",
-        "canonical": "#fa4eb2"
+      "dark-rule": {
+        "role": "neutral",
+        "displayName": "Dark Rule",
+        "canonical": "#5b6b73"
       },
-      "hero-action-text": {
-        "role": "accent",
-        "displayName": "Ink Violet",
-        "canonical": "#26116b"
+      "dark-action": {
+        "role": "primary",
+        "displayName": "Dark Action",
+        "canonical": "#b4d7e4"
+      },
+      "dark-action-ink": {
+        "role": "neutral",
+        "displayName": "Dark Action Ink",
+        "canonical": "#102c3a"
+      },
+      "dark-frame": {
+        "role": "neutral",
+        "displayName": "Dark Frame",
+        "canonical": "#28363d"
+      },
+      "dark-wash": {
+        "role": "neutral",
+        "displayName": "Dark Wash",
+        "canonical": "#253138"
+      },
+      "dark-focus": {
+        "role": "neutral",
+        "displayName": "Dark Focus",
+        "canonical": "#e4b66a"
       }
     },
     "typographyMeta": {
       "display": {
-        "displayName": "Display",
-        "purpose": "Oversized centered homepage headline."
+        "displayName": "Featured project title",
+        "purpose": "Primary application headings."
       },
-      "subtitle": {
-        "displayName": "Subtitle",
-        "purpose": "Secondary homepage display line."
-      },
-      "page-title": {
-        "displayName": "Page title",
-        "purpose": "Projects and About introductions."
-      },
-      "project-title": {
-        "displayName": "Project title",
-        "purpose": "Project library entry headings."
+      "introduction": {
+        "displayName": "Work introduction",
+        "purpose": "Compact introductory headline."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Reading copy and base controls."
+        "purpose": "Readable prose, navigation, and metadata."
       },
-      "label": {
-        "displayName": "Label",
-        "purpose": "Project metadata, notes, summaries, and count."
+      "project-description": {
+        "displayName": "Project description",
+        "purpose": "Featured project purpose."
+      },
+      "action": {
+        "displayName": "Action",
+        "purpose": "Application and contact links."
       }
     },
-    "shadows": [],
+    "shadows": [
+      {
+        "name": "capture",
+        "value": "0 10px 28px #102c3a1a",
+        "purpose": "Application screenshots only."
+      }
+    ],
     "motion": [
       {
-        "name": "scroll-behavior",
+        "name": "anchor-scroll",
         "value": "smooth",
-        "purpose": "Anchor scrolling; auto under prefers-reduced-motion:reduce."
+        "purpose": "Document scrolling; auto under prefers-reduced-motion: reduce."
       }
     ],
     "breakpoints": [
       {
-        "name": "medium",
-        "value": "900px",
-        "query": "(max-width:900px)"
+        "name": "compact-desktop",
+        "value": "1050px"
       },
       {
-        "name": "small",
-        "value": "680px",
-        "query": "(max-width:680px)"
+        "name": "mobile",
+        "value": "680px"
+      },
+      {
+        "name": "narrow-mobile",
+        "value": "390px"
       }
     ],
     "focus": {
-      "value": "3px solid var(--accent-2)",
-      "offset": "5px",
-      "projectChoiceOffset": "-6px",
-      "targetValue": "2px solid var(--accent-2)",
-      "targetOffset": "10px",
-      "smallTargetOffset": "5px"
+      "outline": "3px solid var(--focus)",
+      "outlineOffset": "5px",
+      "captureOffset": "8px"
     },
     "theme": {
-      "defaultCSS": "dark",
-      "initialEnhanced": "light",
+      "default": "light",
+      "selector": "html[data-theme='dark']",
       "storageKey": "theme",
-      "lightClass": "body.light",
-      "note": "Valid persisted choice wins; storage failure does not prevent theme use."
+      "storageFallback": "In-memory toggling when localStorage is unavailable."
     },
-    "rampProvenance": "Synthesized HSL panel ramps with reduced saturation at ends; canonical values come from final CSS overrides. Ramps are metadata, not additional implemented CSS tokens.",
-    "snippetNotes": "Snippets use the real CSS custom-property names with literal light-theme fallbacks. Active selectors retain incumbent appearance; source has no distinct pressed treatment. Font availability uses embedded site faces when present and monospace fallback otherwise.",
-    "ownerWhiteLettering": {
-      "lightCanvas": "#e0d6bf",
-      "darkCanvas": "#181818",
-      "text": "#ffffff",
-      "lightTextKeyline": "1px #544733",
-      "primaryLight": "#391dc4",
-      "primaryDark": "#4b3494",
-      "hoverFill": "#302447",
-      "note": "White lettering is owner-directed; light-theme legibility uses a dark glyph keyline rather than claiming white-to-background AA contrast."
+    "imagery": {
+      "type": "Actual deployed-interface captures",
+      "provenance": "assets/provenance.json",
+      "generatedImages": false
     }
   },
   "components": [
     {
-      "name": "Primary Action",
+      "name": "Contact action",
       "kind": "button",
-      "refersTo": "button-primary",
-      "description": "Solid contact and project action.",
-      "html": "<a class=\"ds-cta\" href=\"#contact\">Email Raev</a>",
-      "css": ".ds-cta{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;display:inline-flex;justify-content:center;align-items:center;min-height:50px;padding:.85rem 1.5rem;background:var(--accent,#391dc4);color:var(--button-text,#ffffff);font-weight:700;line-height:1.1;text-decoration:none;border:2px solid var(--accent,#391dc4)}.ds-cta:hover{background:var(--bg,#e0d6bf);color:var(--accent,#391dc4)}.ds-cta:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-cta:active{font-weight:700}"
+      "refersTo": "solid-link",
+      "description": "The direct email action used on About.",
+      "html": "<a class=\"ds-solid-link\" href=\"mailto:raev.epong@outlook.com\">Email Raev</a>",
+      "css": ".ds-solid-link{font-family:'Public Sans',sans-serif;font-size:14px;line-height:1.65;display:inline-flex;min-height:46px;align-items:center;justify-content:center;background:var(--action,#1b566a);color:var(--action-ink,#fff);padding:.6rem 1.1rem;border-radius:7px;font-weight:600;text-decoration:none}.ds-solid-link:hover{text-decoration:underline}.ds-solid-link:focus-visible{outline:3px solid var(--focus,#805000);outline-offset:5px;}"
     },
     {
-      "name": "Hero Action",
+      "name": "Theme control",
       "kind": "button",
-      "refersTo": "button-hero",
-      "description": "Pink homepage project action.",
-      "html": "<a class=\"ds-hero-cta\" href=\"#projects\">Explore projects</a>",
-      "css": ".ds-hero-cta{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:.85rem 1.5rem;background:#fa4eb2;border:2px solid #fa4eb2;color:#26116b;font-weight:700;line-height:1.1;text-decoration:none}.ds-hero-cta:hover{background:var(--bg,#e0d6bf);color:var(--accent,#391dc4)}.ds-hero-cta:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-hero-cta:active{font-weight:700}"
+      "description": "An optional enhancement to switch light and dark themes.",
+      "html": "<button class=\"ds-theme\" type=\"button\">Dark theme</button>",
+      "css": ".ds-theme{font-family:'Public Sans',sans-serif;font-size:14px;line-height:1.65;min-height:44px;border:1px solid var(--rule,#b2c4cc);border-radius:6px;background:transparent;padding:.5rem .85rem;font-size:13px;color:var(--ink,#102c3a);cursor:pointer}.ds-theme:hover{background:var(--wash,#e0ebf0)}.ds-theme:focus-visible{outline:3px solid var(--focus,#805000);outline-offset:5px;}"
     },
     {
-      "name": "Text Link",
-      "kind": "button",
-      "description": "Secondary accent link.",
-      "html": "<a class=\"ds-link\" href=\"#contact\">Get in touch</a>",
-      "css": ".ds-link{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;display:inline-block;padding:.7rem 0;color:var(--accent-2,#79224c);text-underline-offset:.25em;text-decoration-thickness:1px}.ds-link:hover{color:var(--accent,#391dc4)}.ds-link:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-link:active{text-decoration-thickness:1px}"
-    },
-    {
-      "name": "Theme Control",
-      "kind": "button",
-      "description": "Mode-switching underlined text control.",
-      "html": "<button class=\"ds-theme\" type=\"button\" aria-label=\"Switch to dark mode\">Dark mode</button>",
-      "css": ".ds-theme{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;font-size:23px;min-height:44px;padding:.5rem 0 .5rem 1rem;border:0;background:transparent;color:var(--text,#ffffff);text-decoration:underline;text-underline-offset:.2em;cursor:pointer}.ds-theme:hover{border-color:var(--accent,#391dc4)}.ds-theme:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-theme:active{background:transparent}"
-    },
-    {
-      "name": "Navigation",
-      "kind": "nav",
-      "description": "Current page indicated with text and underline.",
-      "html": "<nav class=\"ds-nav\" aria-label=\"Main navigation\"><a href=\"#home\">Home</a><a href=\"#projects\" aria-current=\"page\">Projects</a><a href=\"#about\">About</a></nav>",
-      "css": ".ds-nav{display:flex;align-items:center;gap:2rem}.ds-nav a{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;display:inline-flex;align-items:center;min-height:44px;font-size:27px;color:var(--muted,#ffffff);text-decoration:none}.ds-nav a:hover,.ds-nav a[aria-current='page']{color:var(--accent,#391dc4)}.ds-nav a[aria-current='page']{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.6em}.ds-nav a:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-nav a:active{color:var(--accent,#391dc4)}"
-    },
-    {
-      "name": "Category Filter",
-      "kind": "chip",
-      "refersTo": "filter",
-      "description": "Unselected category button.",
-      "html": "<button class=\"ds-filter\" type=\"button\" aria-pressed=\"false\">Data analytics</button>",
-      "css": ".ds-filter{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;min-height:44px;padding:.5rem 1rem;font-size:23px;color:var(--muted,#ffffff);background:transparent;border:1px solid var(--line,#88795f);cursor:pointer}.ds-filter:hover{border-color:var(--accent,#391dc4)}.ds-filter:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-filter:active{background:transparent}"
-    },
-    {
-      "name": "Selected Category Filter",
-      "kind": "chip",
-      "refersTo": "filter-selected",
-      "description": "Selected category carried by aria-pressed.",
-      "html": "<button class=\"ds-filter-selected\" type=\"button\" aria-pressed=\"true\">All projects</button>",
-      "css": ".ds-filter-selected{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;min-height:44px;padding:.5rem 1rem;font-size:23px;font-weight:700;color:var(--button-text,#ffffff);background:var(--accent,#391dc4);border:1px solid var(--accent,#391dc4);cursor:pointer}.ds-filter-selected:hover{border-color:var(--accent,#391dc4)}.ds-filter-selected:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-filter-selected:active{font-weight:700}"
-    },
-    {
-      "name": "Search Input",
+      "name": "Labeled project search",
       "kind": "input",
       "refersTo": "search",
-      "description": "Visible label with square search field.",
-      "html": "<label class=\"ds-label\" for=\"ds-search\">Find a project</label><input class=\"ds-search\" id=\"ds-search\" type=\"search\" placeholder=\"Search name, tool, or topic\">",
-      "css": ".ds-label{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;color:var(--text,#ffffff);display:block}.ds-search{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;width:100%;max-width:420px;min-height:46px;padding:.6rem .85rem;font-size:24px;border:1px solid var(--line,#88795f);background:var(--surface,#ece4d3);color:var(--text,#ffffff);caret-color:var(--accent,#391dc4);border-radius:0}.ds-search::placeholder{color:var(--muted,#ffffff);opacity:1}.ds-search:hover{border-color:var(--line,#88795f)}.ds-search:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-search:active{background:var(--surface,#ece4d3)}"
+      "description": "Text search in the project index.",
+      "html": "<div class=\"ds-search\"><label for=\"ds-query\">Find a project</label><input id=\"ds-query\" type=\"search\" placeholder=\"Search name, tool, or topic\" autocomplete=\"off\"></div>",
+      "css": ".ds-search{font-family:'Public Sans',sans-serif;font-size:14px;line-height:1.65;color:var(--ink,#102c3a)}.ds-search label{display:block;font-size:12px;color:var(--muted,#4e6570);margin-bottom:.3rem}.ds-search input{font:inherit;width:100%;box-sizing:border-box;min-height:44px;padding:.5rem .75rem;background:var(--paper,#fff);color:var(--ink,#102c3a);border:1px solid var(--rule,#b2c4cc);border-radius:6px;font-size:13px;caret-color:var(--action,#1b566a)}.ds-search input::placeholder{color:var(--muted,#4e6570);opacity:1}.ds-search input:focus-visible{outline:3px solid var(--focus,#805000);outline-offset:5px;}"
     },
     {
-      "name": "Native Project Disclosure",
+      "name": "Main navigation",
+      "kind": "nav",
+      "description": "Three page links with the current location underlined.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Main navigation\"><a href=\"./index.html\" aria-current=\"page\">Work</a><a href=\"./projects.html\">Project index</a><a href=\"./about.html\">About</a></nav>",
+      "css": ".ds-nav{font-family:'Public Sans',sans-serif;font-size:14px;line-height:1.65;display:flex;align-items:center;gap:2rem;color:var(--ink,#102c3a)}.ds-nav a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:none}.ds-nav a[aria-current=\"page\"]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.55em}.ds-nav a:focus-visible{outline:3px solid var(--focus,#805000);outline-offset:5px;}"
+    },
+    {
+      "name": "Project disclosure",
       "kind": "custom",
-      "refersTo": "disclosure",
-      "description": "Keyboard-operable details panel.",
-      "html": "<details class=\"ds-details\"><summary>Project details<span class=\"ds-sr\">: Touchline</span></summary><div class=\"ds-copy\"><p>Explores team form, matchups, and model predictions.</p></div></details>",
-      "css": ".ds-details{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;margin-top:.5rem;color:var(--text,#ffffff)}.ds-details summary{width:fit-content;min-height:44px;padding:.5rem .25rem .5rem 0;font-size:22px;cursor:pointer}.ds-details summary:hover{color:var(--accent,#391dc4)}.ds-details summary:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-details summary:active{cursor:pointer}.ds-copy{margin-top:.5rem;padding:1rem 1.5rem;max-width:78ch;background:var(--surface,#ece4d3);color:var(--muted,#ffffff);font-size:24px}.ds-copy p{margin:0}.ds-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}"
+      "description": "Native details for approach, limits, and source status.",
+      "html": "<details class=\"ds-details\"><summary>Inside the project<span aria-hidden=\"true\" class=\"ds-mark\"></span></summary><div class=\"ds-body\"><p>Static pages make the full project collection available without JavaScript. Search, category filters, and a persistent theme add progressive enhancements.</p><p class=\"ds-limit\">Model demos live in separate Python applications; this deployment serves the portfolio pages.</p><p class=\"ds-source\">Public source</p></div></details>",
+      "css": ".ds-details{font-family:'Public Sans',sans-serif;font-size:14px;line-height:1.65;color:var(--ink,#102c3a)}.ds-details summary{display:flex;gap:1.5rem;justify-content:space-between;align-items:center;cursor:pointer;min-height:44px;list-style:none;color:var(--action,#1b566a);font-weight:600;font-size:13px}.ds-details summary::-webkit-details-marker{display:none}.ds-details summary:focus-visible{outline:3px solid var(--focus,#805000);outline-offset:5px;}.ds-mark{flex:none;width:18px;height:18px;position:relative}.ds-mark::before,.ds-mark::after{content:\"\";position:absolute;background:currentColor;left:3px;right:3px;top:8px;height:2px}.ds-mark::after{transform:rotate(90deg)}.ds-details[open] .ds-mark::after{transform:none}.ds-body{padding:.85rem 0 1rem;font-size:14px}.ds-body p{margin:0}.ds-body p+p{margin-top:.8rem}.ds-limit,.ds-source{color:var(--muted,#4e6570)}.ds-source{font-size:12px}"
     },
     {
-      "name": "Project Choice",
-      "kind": "card",
-      "description": "Linked title, category, and inline arrow.",
-      "html": "<a class=\"ds-choice\" href=\"#touchline\"><span>Touchline</span><small>Machine learning</small><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14m-6-6 6 6-6 6\"/></svg></a>",
-      "css": ".ds-choice{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;display:grid;grid-template-columns:1fr 24px;gap:.35rem 1rem;padding:1.25rem 0;border-top:2px solid var(--accent,#391dc4);border-bottom:1px solid var(--line,#88795f);color:var(--text,#ffffff);text-decoration:none}.ds-choice>span{font:500 27px/1.15 var(--display,'Pixelify Sans',monospace)}.ds-choice small{grid-row:2;font-size:22px;color:var(--muted,#ffffff)}.ds-choice svg{grid-column:2;grid-row:1/3;width:24px;height:24px;align-self:center;fill:none;stroke:var(--accent,#391dc4);stroke-width:1.5}.ds-choice:hover{background:var(--surface-2,#d5c7ac);color:var(--accent,#391dc4)}.ds-choice:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;outline-offset:-6px}.ds-choice:active{border-top-color:var(--accent,#391dc4)}"
+      "name": "Screenshot view switches",
+      "kind": "button",
+      "description": "The real Touchline view selection controls; the live page also updates its image and caption.",
+      "html": "<div class=\"ds-capture-controls\" role=\"group\" aria-label=\"Choose Touchline interface preview\"><button type=\"button\" aria-pressed=\"true\">Overview</button><button type=\"button\" aria-pressed=\"false\">Team analysis</button></div>",
+      "css": ".ds-capture-controls{display:flex;gap:.4rem;padding-bottom:1rem}.ds-capture-controls button{font-family:'Public Sans',sans-serif;font-size:14px;line-height:1.65;border:1px solid var(--muted,#4e6570);border-radius:5px;background:transparent;color:var(--ink,#102c3a);font-size:12px;padding:.4rem .85rem;min-height:44px;cursor:pointer}.ds-capture-controls button[aria-pressed=\"true\"]{background:var(--action,#1b566a);color:var(--action-ink,#fff);border-color:var(--action,#1b566a)}.ds-capture-controls button:focus-visible{outline:3px solid var(--focus,#805000);outline-offset:5px;}"
+    },
+    {
+      "name": "Category selection",
+      "kind": "button",
+      "description": "Underlined category buttons in the project index.",
+      "html": "<div class=\"ds-filters\"><button type=\"button\" aria-pressed=\"true\">All projects</button><button type=\"button\" aria-pressed=\"false\">Machine learning</button></div>",
+      "css": ".ds-filters{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem}.ds-filters button{font-family:'Public Sans',sans-serif;font-size:14px;line-height:1.65;min-height:44px;border:0;border-bottom:2px solid transparent;background:transparent;padding:.6rem 0;color:var(--muted,#4e6570);font-size:13px;cursor:pointer}.ds-filters button[aria-pressed=\"true\"]{border-color:var(--action,#1b566a);color:var(--ink,#102c3a);font-weight:600}.ds-filters button:hover{color:var(--ink,#102c3a)}.ds-filters button:focus-visible{outline:3px solid var(--focus,#805000);outline-offset:5px;}"
     }
   ],
   "narrative": {
-    "northStar": "The Pixel Project Library",
-    "overview": "Oversized pixel lettering supplies the identity; the khaki canvas, electric blue, and pink keep the portfolio open and playful. Typography leads the composition, with generous space around the headline and restrained rules separating project choices.\n\nThis is a portfolio for employers and clients to explore real work. Its arcade character comes from embedded pixel fonts and color, while readable descriptions, direct links, and native disclosures keep the interaction familiar. The latest user-supplied visual reference supersedes the earlier navy/lime direction.",
+    "northStar": "Application Exhibition",
+    "overview": "Real application screens carry the visual identity. A cool daylight canvas, dark ink, and condensed project titles give each build room to be examined. Readable prose explains purpose, tools, approach, and limits beside the work.\n\nThe ordered exhibition leads from complete applications to smaller prototypes; its numbering is editorial presentation, never a benchmark score. The separate project index makes the full collection searchable, while About stays factual. This is a code-led replacement; the concept engine was unavailable and no seeded catalog world is claimed.",
     "keyCharacteristics": [
-      "Oversized Pixelify Sans display with VT323 throughout supporting text.",
-      "Khaki, electric blue, and pink in light mode; violet and pink on charcoal black.",
-      "Flat, square-edged surfaces and thin structural rules.",
-      "Real project descriptions and progressively enhanced navigation."
+      "Actual interface captures at generous scale.",
+      "Left-aligned condensed headings with readable sans-serif prose.",
+      "Quiet rules, tonal frames, and direct application or source links.",
+      "Complete static content with optional interactive enhancements."
     ],
-    "rules": [
-      {
-        "name": "The Theme Pair Rule",
-        "body": "Apply foreground and surface roles from the same theme; preserve the explicit pink hero-action exception.",
-        "section": "colors"
-      },
-      {
-        "name": "The Pixel Voice Rule",
-        "body": "Keep display, navigation, controls, and reading text within the two embedded pixel families.",
-        "section": "typography"
-      }
-    ],
+    "rules": [],
     "dos": [
-      "Do use Pixelify Sans for major headings and VT323 for supporting text and controls.",
-      "Do use the paired light and dark color roles, retaining the hot-pink hero action.",
-      "Do preserve the oversized centered homepage headline and three direct project choices.",
-      "Do keep the library readable as vertical entries with native details and real search results.",
-      "Do retain keyboard focus, visible labels, usable links without JavaScript, and reduced-motion support.",
-      "Do distinguish public source links from authorized summaries of private work."
+      "Do lead with actual application captures and keep their provenance and snapshot captions accurate.",
+      "Do use Barlow Condensed 600 for headings and Public Sans for prose and controls.",
+      "Do preserve the editorial order across Work and Project index.",
+      "Do retain visible focus, native disclosures, and complete content without JavaScript."
     ],
     "donts": [
-      "Don't reintroduce the superseded navy/lime identity or replace pixel body typography with a generic sans.",
-      "Don't add shadows, pill controls, or decorative rasters to establish the visual identity.",
-      "Don't turn the project library into a dense dashboard or hide its core content behind JavaScript.",
-      "Don't invent accuracy scores, hosted demos, project results, or links to private repositories."
+      "Don't replace work with a promotional slogan, fabricated interface, or generic metric cards.",
+      "Don't turn editorial positions into scores or imply that captured forecasts promise future results.",
+      "Don't publish private source links or invent demonstrations and accuracy claims.",
+      "Don't add decorative shadows or image-generated artwork to establish the site's identity."
     ]
   }
 }

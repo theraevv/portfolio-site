@@ -1,0 +1,23 @@
+{
+  "type": "interface screenshots",
+  "source": "Captured directly from the owner\u2019s public deployed applications with the browser screenshot API; no interface values or imagery were fabricated.",
+  "captured": "2026-12-23",
+  "files": {
+    "touchline.jpg": {
+      "url": "https://touchline-football-phi.vercel.app/",
+      "state": "Overview"
+    },
+    "touchline-analysis.jpg": {
+      "url": "https://touchline-football-phi.vercel.app/",
+      "state": "Team analysis, default team"
+    },
+    "market-chart.jpg": {
+      "url": "https://market-cartridge.vercel.app/",
+      "state": "AAPL 1-day preset forecast generated for screenshot; displayed results belong to that run."
+    },
+    "bakery.jpg": {
+      "url": "https://epongs-bakery.vercel.app/",
+      "state": "Homepage"
+    }
+  }
+}

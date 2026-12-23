@@ -1,31 +1,32 @@
-# Raevfolio
+# Raev Epong portfolio
 
-A portfolio of data analytics and applied machine learning projects. Visit the [live site](https://portfolio-site-gold-xi.vercel.app) for the home, projects, and about pages.
+A static portfolio of data analytics, applied machine learning, and web applications. The showcase and searchable project index both contain twelve distinct projects, ordered from more complete applications through smaller experiments. This is editorial ordering, not a benchmark score.
 
-The project library contains 12 distinct projects drawn from the owner's six repositories. Search and category filters enhance server-independent HTML; all entries and native project details remain available without JavaScript. Private projects have authorized summaries and public application links where available, without publishing private source links.
+## Site map
 
-## Design and content
+- `index.html`: work showcase with real application captures, an analysis excerpt, and the remaining projects.
+- `projects.html`: the complete ordered collection with progressive search and category filtering.
+- `about.html`: background, tools, work links, and direct contact.
+- `styles.css`: the complete responsive light/dark design and embedded Barlow Condensed / Public Sans fonts.
+- `script.js`: screenshot-preview switching, project filters, theme persistence, and the preserved JSON fetch helper.
+- `assets/`: browser captures from the public deployed applications; `provenance.json` records sources and interface states. Screenshot results belong to their captured run, not a forecast guarantee.
+- `FONT-LICENSES.txt`: the fonts' SIL Open Font License notices.
+- `PRODUCT.md` and `DESIGN.md`: product truth and the current visual system.
 
-- Pixelify Sans display type and VT323 body type are embedded in `styles.css`, so pixel typography does not depend on a third-party font request. `FONT-LICENSES.txt` retains their SIL Open Font Licenses.
-- Light mode uses a pale khaki canvas with white pixel lettering, electric blue, and pink inspired by the supplied visual reference. A persistent charcoal-black dark theme is available; storage-denied environments still work. Without JavaScript, the CSS dark theme and all static content remain available.
-- Edit project descriptions, tools, details, links, and categories in `projects.html`. Keep the homepage project selection and total consistent when adding or removing entries.
-- `PRODUCT.md` records scope and content constraints; `DESIGN.md` records the implemented visual system.
-- The portfolio describes notebooks and API prototypes accurately and does not imply that model endpoints run on the static deployment.
-
-## Repository map
-
-- Static website: `index.html`, `projects.html`, `about.html`, `styles.css`, and `script.js`.
-- Optional Flask API: `app.py` contains model-backed demo endpoints.
-- Stock viewer: `stock_viewer.py` is a separate Streamlit entry point.
-- Hosting options: [DEPLOYMENT.md](DEPLOYMENT.md).
+Public repositories have source links. Authorized summaries of private projects omit private code and repository links. Project descriptions distinguish deployed interfaces, local applications, notebooks, and educational prototypes. No fabricated model scores or business outcomes are used.
 
 ## Run locally
 
-Serve the static pages with `python -m http.server 8000`, then open `http://localhost:8000`.
+Serve this directory with `python -m http.server 8000`, then open `http://localhost:8000`. The three static pages also open directly from disk. All project content, links, and native details remain usable without JavaScript. Search, screenshot controls, and the theme switch appear only after their enhancements initialize. Theme switching works when browser storage is unavailable.
 
-To run the Flask API, install `requirements.txt` and run `python app.py`. Model-backed endpoints use the serialized files in `models/`, which are tracked in this repository. Check the model paths in `app.py` for the demo you want to run.
+Project content is static in the two work pages. When adding a project, update both pages and preserve their shared order; keep category values consistent with the index filter controls. Add image sources and capture states to `assets/provenance.json` when adding a real interface screenshot.
 
-## Deployment status
+## Deployment
 
-The current Vercel configuration serves the static pages. Flask and model files are not included in that static deployment, so prediction features require a separate backend and a matching `API_BASE` in `config.js`. See [DEPLOYMENT.md](DEPLOYMENT.md) for setup notes.
+`vercel.json` serves HTML, CSS, JavaScript, and `assets/**` as static files. Fonts are embedded so there is no runtime font-provider dependency. The optional Flask API (`app.py` and `models/`) and separate Streamlit stock viewer are not served by this static deployment. Existing backend configuration remains unchanged; see `DEPLOYMENT.md`.
 
+Model-backed demos require their own host, dependencies, model artifacts, and configuration. The portfolio does not call those endpoints or imply they are running as part of this static site.
+
+## Validation
+
+All three routes were checked in Chromium at 320, 390, 768, 1024, and 1440 pixels for overflow. The checks exercise loaded fonts and images, the shared twelve-project order, screenshot switching, theme persistence, combined search/category filters, empty/reset states, anchor recovery, native details, keyboard skip navigation, reduced motion, disabled JavaScript, and denied storage. Real deployed applications were opened for interface captures; this is not a comprehensive application or model-accuracy audit.

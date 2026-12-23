@@ -1,204 +1,156 @@
 ---
 name: Raevfolio
-description: A reference-led pixel portfolio for data, machine learning, and web projects.
+description: Actual applications, analysis, and smaller experiments in an ordered exhibition.
 colors:
-  bg: "#181818"
-  surface: "#232323"
-  surface-2: "#303030"
-  line: "#888888"
-  text: "#ffffff"
-  muted: "#ffffff"
-  accent: "#c0a8ff"
-  accent-2: "#ff92d1"
-  button-text: "#171025"
-  light-bg: "#e0d6bf"
-  light-surface: "#ece4d3"
-  light-surface-2: "#d5c7ac"
-  light-line: "#88795f"
-  light-text: "#ffffff"
-  light-muted: "#ffffff"
-  light-accent: "#391dc4"
-  light-accent-2: "#79224c"
-  light-button-text: "#ffffff"
-  hero-action-bg: "#fa4eb2"
-  hero-action-text: "#26116b"
+  canvas: "#edf2f5"
+  paper: "#ffffff"
+  ink: "#102c3a"
+  muted: "#4e6570"
+  rule: "#b2c4cc"
+  action: "#1b566a"
+  action-ink: "#ffffff"
+  frame: "#d7e4eb"
+  wash: "#e0ebf0"
+  focus: "#805000"
+  honey: "#e4b66a"
+  dark-canvas: "#171b1e"
+  dark-paper: "#242b2f"
+  dark-ink: "#eef4f6"
+  dark-muted: "#b3c2ca"
+  dark-rule: "#5b6b73"
+  dark-action: "#b4d7e4"
+  dark-action-ink: "#102c3a"
+  dark-frame: "#28363d"
+  dark-wash: "#253138"
+  dark-focus: "#e4b66a"
 typography:
   display:
-    fontFamily: "'Pixelify Sans', monospace"
-    fontSize: "clamp(64px,10.6vw,152px)"
-    fontWeight: 500
-    lineHeight: 0.9
-    letterSpacing: "-.035em"
-  subtitle:
-    fontFamily: "'Pixelify Sans', monospace"
-    fontSize: "clamp(32px,5.6vw,80px)"
-    fontWeight: 500
-    lineHeight: 1.05
+    fontFamily: "'Barlow Condensed', sans-serif"
+    fontSize: "clamp(54px,6.5vw,88px)"
+    fontWeight: 600
+    lineHeight: 1
+    letterSpacing: "-.015em"
+  introduction:
+    fontFamily: "'Barlow Condensed', sans-serif"
+    fontSize: "clamp(52px,5.1vw,74px)"
+    fontWeight: 600
+    lineHeight: 1
     letterSpacing: "-.02em"
-  page-title:
-    fontFamily: "'Pixelify Sans', monospace"
-    fontSize: "clamp(50px,7vw,96px)"
-    fontWeight: 500
-    lineHeight: 1.05
-    letterSpacing: "-.025em"
-  project-title:
-    fontFamily: "'Pixelify Sans', monospace"
-    fontSize: "clamp(30px,3vw,40px)"
-    fontWeight: 500
-    lineHeight: 1.1
   body:
-    fontFamily: "'VT323', monospace"
-    fontSize: "25px"
+    fontFamily: "'Public Sans', sans-serif"
+    fontSize: "16px"
     fontWeight: 400
-    lineHeight: 1.35
-  label:
-    fontFamily: "'VT323', monospace"
-    fontSize: "22px"
+    lineHeight: 1.65
+  project-description:
+    fontFamily: "'Public Sans', sans-serif"
+    fontSize: "20px"
+    lineHeight: 1.55
+  action:
+    fontFamily: "'Public Sans', sans-serif"
+    fontSize: "14px"
+    fontWeight: 600
 rounded:
-  input: "0"
+  control: "6px"
+  action: "7px"
+  capture: "8px"
+  frame: "16px"
 spacing:
-  section: "clamp(3rem,7vw,6rem)"
-  container-gutter: "3rem"
-  mobile-container-gutter: "2rem"
-  grid-gap: "2rem"
+  feature-separation: "6rem"
+  frame-padding: "1.5rem"
+  notes-gap: "4rem"
 components:
-  button-primary:
-    backgroundColor: "{colors.accent}"
-    textColor: "{colors.button-text}"
-    padding: ".85rem 1.5rem"
-    typography: "25px/1.1 'VT323', monospace"
-  button-hero:
-    backgroundColor: "{colors.hero-action-bg}"
-    textColor: "{colors.hero-action-text}"
-    padding: ".85rem 1.5rem"
-  button-primary-hover:
-    backgroundColor: "{colors.bg}"
-    textColor: "{colors.accent}"
-  filter:
-    backgroundColor: "transparent"
-    textColor: "{colors.muted}"
-    padding: ".5rem 1rem"
-  filter-selected:
-    backgroundColor: "{colors.accent}"
-    textColor: "{colors.button-text}"
+  solid-link:
+    backgroundColor: "{colors.action}"
+    textColor: "{colors.action-ink}"
+    rounded: "{rounded.action}"
+    padding: ".6rem 1.1rem"
   search:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.text}"
-    rounded: "{rounded.input}"
-    padding: ".6rem .85rem"
-  disclosure:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.muted}"
-    padding: "1rem 1.5rem"
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.control}"
+    padding: ".5rem .75rem"
+  screenshot-frame:
+    backgroundColor: "{colors.frame}"
+    rounded: "{rounded.frame}"
+    padding: "{spacing.frame-padding}"
 ---
 
 # Design System: Raevfolio
 
 ## Overview
 
-**Creative North Star: "The Pixel Project Library"**
+**Creative North Star: "Application Exhibition"**
 
-Oversized pixel lettering supplies the identity; the khaki canvas, electric blue, and pink keep the portfolio open and playful. Typography leads the composition, with generous space around the headline and restrained rules separating project choices.
+Real application screens carry the visual identity. A cool daylight canvas, dark ink, and condensed project titles give each build room to be examined. Readable prose explains purpose, tools, approach, and limits beside the work.
 
-This is a portfolio for employers and clients to explore real work. Its arcade character comes from embedded pixel fonts and color, while readable descriptions, direct links, and native disclosures keep the interaction familiar. The latest user-supplied visual reference supersedes the earlier navy/lime direction.
+The ordered exhibition leads from complete applications to smaller prototypes; its numbering is editorial presentation, never a benchmark score. The separate project index makes the full collection searchable, while About stays factual. This is a code-led replacement; the concept engine was unavailable and no seeded catalog world is claimed.
 
 **Key Characteristics:**
-- Oversized Pixelify Sans display with VT323 throughout supporting text.
-- Khaki, electric blue, and pink in light mode; violet and pink on charcoal black.
-- Flat, square-edged surfaces and thin structural rules.
-- Real project descriptions and progressively enhanced navigation.
+- Actual interface captures at generous scale.
+- Left-aligned condensed headings with readable sans-serif prose.
+- Quiet rules, tonal frames, and direct application or source links.
+- Complete static content with optional interactive enhancements.
 
 ## Colors
 
-The palette is bright and typographic, with color used to establish hierarchy and action.
+Cool mist and ink establish the common ground; screenshots retain each application's own colors.
 
 ### Primary
-- **Electric Blue** (light-accent): Hero lettering, primary actions, project links, and selected filters in light mode.
-- **Soft Violet** (accent): The corresponding primary role in dark mode.
-
-### Secondary
-- **Deep Berry** (light-accent-2) and **Pixel Pink** (accent-2): Secondary links, metadata, and focus outlines in their respective themes.
-- **Hot Pink** (hero-action-bg) with **Ink Violet** (hero-action-text): The homepage hero action in both themes; this is a local component exception.
+- **Deep Teal** (`action`): application and contact actions, links, and selected filters. Dark mode uses pale blue against charcoal.
+- **Honey** (`honey`): text selection and the dark-theme focus outline. Light-theme keyboard focus uses `focus` for contrast.
 
 ### Neutral
-- **Khaki Canvas** (light-bg), **Khaki Surface** (light-surface), and **Muted Rose Surface** (light-surface-2): Light page background, disclosure/input surface, and contact/hover layer.
-- **Charcoal Canvas** (bg), **Charcoal Surface** (surface), and **Raised Tone** (surface-2): Dark equivalents, expressed through color rather than shadows.
-- Text, muted, and line tokens provide the corresponding foreground, supporting copy, and separator roles. Frontmatter lists exact values for both themes.
-
-The unprefixed color tokens describe the final CSS `:root` values; `body.light` replaces those variables with the light-prefixed values. JavaScript initializes light mode unless a valid theme was saved, and persists explicit choices when storage is available. Without JavaScript the CSS default is dark. Browser chrome metadata follows the active canvas color.
-
-**The Theme Pair Rule.** Apply foreground and surface roles from the same theme; preserve the explicit pink hero-action exception.
+- **Mist / Paper / Ink** (`canvas`, `paper`, `ink`): page ground, input surfaces, and primary text.
+- **Slate / Rule / Frame / Wash** (`muted`, `rule`, `frame`, `wash`): supporting copy, dividers, screenshot surrounds, and quiet panels.
+- The `dark-*` tokens replace the corresponding roles under `html[data-theme='dark']`; they are a complete neutral-charcoal theme, not a recoloring of the application screenshots.
+- Project-specific frames remain `#e1dfcd` for Market Cartridge and `#e8d4c0` for the bakery. Their captions retain matching dark colors in both themes. The Superstore evidence panel stays `#183e50` with `#f2f7f9` text. The footer stays ink with mist text and `#c5d8df` supporting copy.
 
 ## Typography
 
-**Display:** Pixelify Sans, monospace fallback. **Body and labels:** VT323, monospace fallback. Both are embedded in the stylesheet with OFL notices in `FONT-LICENSES.txt`; network font loading is unnecessary.
+**Display / Body Fonts:** Barlow Condensed 600 and Public Sans, each with a sans-serif fallback. Font files are embedded in CSS; their licenses are retained in the project. There is no modular type scale.
 
 ### Hierarchy
-- **Display:** The homepage headline uses the display token, followed by the subtitle token. At 900px and below, headline/subtitle sizes become 10.5vw/5.8vw; at 680px and below they become 10.3vw/6.3vw, with headline line-height 1.
-- **Page title:** Compact page introductions use the page-title token.
-- **Section headline:** Pixelify Sans 500, clamp(32px,3.1vw,44px)/1.05; contact headlines use clamp(30px,3.5vw,46px)/1.1.
-- **Project title:** The project-title token becomes 32px at 680px and below. Practice and skill titles use 29px/1.1, weight 500.
-- **Body:** VT323 25px/1.35. Homepage introductory copy is 26px/1.3 and supporting copy is 24px. Disclosure bodies use 24px.
-- **Label:** VT323 22px for metadata, counts, notes, and summaries; filters are 23px, reducing to 21px on small screens.
-- **Navigation and brand:** Navigation is 27px VT323; the brand is 700 28px/1.2 Pixelify Sans. Small screens use 25px for both.
-
-**The Pixel Voice Rule.** Keep display, navigation, controls, and reading text within the two embedded pixel families.
+- **Display:** featured project titles use the frontmatter display role; mobile titles become 48px.
+- **Introduction:** the Work title uses the introduction role; mobile is 54px. Page titles use `clamp(48px,5.5vw,80px)` and About's name uses `clamp(72px,8vw,112px)`.
+- **Title:** smaller projects use 34px, index entries 36px; mobile becomes 30px and 32px respectively.
+- **Body:** Public Sans 400, with a general 70ch maximum paragraph measure. Featured descriptions use 47ch; supporting metadata is 12–14px.
+- **Action:** Public Sans 600, generally 14px, with 44px minimum interaction heights. Numerical positions and evidence tables use tabular numerals.
 
 ## Layout
 
-The static site has three pages sharing a sticky header, a centered main container, and footer. Main width is min(1180px, calc(100% - 3rem)); at 680px and below its width is calc(100% - 2rem). The header caps at 1440px, has a minimum height of 88px, and uses viewport-aware horizontal padding.
+The header and main content share `min(1280px, calc(100% - 5rem))`. Two-column introductions and project notes use generous gaps; broad 16:9 application captures dominate the showcase. Three featured applications lead, followed by the analysis panel and divided rows for smaller work. The index is an ordered row layout, not a repeated card grid.
 
-The homepage hero is centered and block-level, with a large headline, subtitle, introductory copy, and centered actions. Three project choices follow in equal columns with 2rem gaps and a 4rem top margin. On small screens these become vertical rows with a 3rem top margin.
-
-The project library is a vertical list rather than a tile grid. Each entry has metadata, a text column, a 250px link column, and native details beneath. It becomes one column at 680px. About sections use a 1:2 column split and stack at the same breakpoint. Practice areas use three equal columns. Section padding uses the section token; contact panels use clamp(1.5rem,4vw,3rem).
-
-The two layout breakpoints are max-width:900px and max-width:680px. At 900px the footer becomes one column; at 680px header navigation wraps onto a full-width row. Search and filters wrap naturally. Paragraphs default to 70ch, with project descriptions limited to 65ch and disclosure panels to 78ch.
+At 1050px and below, outer space becomes 1.5rem per side, most two-column gaps become 2.25rem, the search tools stack, and index actions move below their text. At 680px and below, outer space becomes 1rem, navigation wraps onto its own row, prose sections stack, screenshots have .65rem padding, and index thumbnails are hidden. Featured sections separate by 3.5rem on mobile. At 390px and below, featured headings and actions stack. No sticky header is used.
 
 ## Elevation & Depth
 
-The interface is flat: there are no authored box shadows or text shadows. Surface and surface-2 create depth through tonal changes. The sticky header uses the page background and z-index 10; the keyboard skip link sits above it at z-index 100.
-
-**Shadow Vocabulary:** None. Use existing surface roles and structural borders.
+Mostly flat tonal layering and 1px rules keep attention on the interfaces. **Shadow Vocabulary:** `0 10px 28px #102c3a1a` appears only on application screenshots. Do not extend that shadow to navigation, project rows, or controls.
 
 ## Shapes
 
-Forms and content regions are rectangular, with square-edged composition and no pill treatment. Search inputs explicitly set border-radius:0. Project rows and footer use 1px separator rules; desktop project choices begin with a 2px primary-color rule. Primary actions use 2px borders. No decorative raster assets are needed for this identity.
+Controls have 5–7px corners, captures 8px, and large screenshot frames 16px. Mobile frames reduce to 10px and captures to 5px. Evidence and empty-state panels use 12px; the About links panel uses 14px. Project rows are separated by straight rules.
 
 ## Components
 
-- **Navigation — plain and readable.** Brand on the left, text navigation and theme control on the right. Active navigation uses the primary color and a 3px underline with .6em offset, identified by `aria-current="page"`. Navigation targets have a 44px minimum height.
-- **Primary actions — solid rectangles.** Inline-flex, centered, minimum 50px high, .85rem 1.5rem padding, bold 25px VT323, 2px primary-color border. Hover changes to canvas background with primary text. The hero action uses the explicit hot-pink/ink-violet colors, retaining its pink border on hover.
-- **Text links and theme control — lightweight.** Secondary links use the secondary accent. Theme control is underlined text with no border or filled surface, minimum 44px high, and describes the mode it will switch to.
-- **Project choices — ruled invitations.** A title, category, and decorative inline arrow form each linked row. Desktop title text is 27px Pixelify Sans (24px at 900px); small screens restore 27px. Hover adds the second surface tone; focus moves the common outline inside the row.
-- **Filter buttons — outlined controls.** Minimum 44px high, 1px separator-color border, muted text, transparent background. Selected state uses primary fill, button text, and bold type, with `aria-pressed` carrying state. Hover changes the border to primary.
-- **Search — explicit label and square input.** A visible label accompanies a minimum 46px-high, 24px input, with surface fill and separator border. Its desktop maximum width is 420px; mobile removes that maximum. Placeholder uses the muted color at full opacity. Reset is an underlined secondary-color text button.
-- **Project entries and details — content first.** Entries use thin top rules and native `details/summary`; the summary has a 44px minimum height and changes to primary on hover. Expanded copy uses the surface fill and 1rem 1.5rem padding. Public links and private-source notes occupy the same supporting column.
-- **Contact strip — tonal invitation.** A surface-2 panel with a display heading, supporting copy, and direct contact action; padding scales with the viewport.
-- **Result feedback — truthful and quiet.** The live count reflects actual category/text matches. A bordered empty state offers reset guidance; no synthetic project or result is added.
+- **Navigation:** a compact name and role, three direct page links, and an optional theme control. The current page has an underline; navigation links keep 44px minimum height. The theme button is transparent with a 1px rule, 6px corners, and a wash hover fill; its visible text supplies the accessible name.
+- **Actions:** solid teal links with contrasting text and 7px corners identify the first featured action and contact routes. Remaining project links are text actions. Hover underlines links; all keyboard targets receive a 3px focus outline with 5px offset. No disabled or error variants are implemented.
+- **Screenshot exhibition:** real 16:9 captures inside tonal frames, linked directly to the live project, with factual captions. Touchline's Overview and Team analysis buttons switch image, alt text, caption, and `aria-pressed`; selection uses the theme action and action-ink colors. Inactive view buttons use ink text and muted borders; the Touchline caption uses the muted text role. Screenshots and their states are recorded in `assets/provenance.json`; no generated imagery is used.
+- **Native disclosure:** `details` and `summary` expose approach, limitations, and source status. A small plus becomes a minus when open. The disclosure remains functional without JavaScript.
+- **Project index:** ordered rows preserve the showcase order. Category buttons use an underline for selection; a labeled search field filters all entered terms together with the category. A polite count reports results, an empty panel offers recovery, and reset restores the collection. Hash navigation clears filters to reveal the destination.
+- **Evidence panel:** a compact, captioned table reports source-backed analysis figures with tabular numerals. It is specific evidence, not a generic metrics component.
 
-All interactive elements share a 3px secondary-accent `:focus-visible` outline with 5px offset. Linked project rows use -6px offset; targeted project entries receive a separate 2px outline with 10px offset (5px on small screens). There are no authored pressed animations, disabled visuals, or validation-error variants.
-
-Accessibility and progressive enhancement are structural: skip-to-content navigation, semantic landmarks, visible search label, polite live result count, accessible filter state, native disclosures, and descriptive links. Full project content and normal links work without JavaScript; theme and search/filter controls stay hidden until their enhancement initializes. Reduced-motion preference disables smooth scrolling. Hash navigation reveals matching projects after resetting active filters. These are implementation facts, not a claim of a complete accessibility audit.
+JavaScript reveals theme, view-switch, and filter controls only after initialization. Without it, every project, normal link, native disclosure, and default Touchline capture remains available in the light theme. Theme storage failures are caught; toggling still works in memory. Reduced-motion preference disables smooth scrolling. These are implementation facts, not a claim of a comprehensive accessibility audit.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** use Pixelify Sans for major headings and VT323 for supporting text and controls.
-- **Do** use the paired light and dark color roles, retaining the hot-pink hero action.
-- **Do** preserve the oversized centered homepage headline and three direct project choices.
-- **Do** keep the library readable as vertical entries with native details and real search results.
-- **Do** retain keyboard focus, visible labels, usable links without JavaScript, and reduced-motion support.
-- **Do** distinguish public source links from authorized summaries of private work.
+- **Do** lead with actual application captures and keep their provenance and snapshot captions accurate.
+- **Do** use Barlow Condensed 600 for headings and Public Sans for prose and controls.
+- **Do** preserve the editorial order across Work and Project index.
+- **Do** retain visible focus, native disclosures, and complete content without JavaScript.
 
 ### Don't:
-- **Don't** reintroduce the superseded navy/lime identity or replace pixel body typography with a generic sans.
-- **Don't** add shadows, pill controls, or decorative rasters to establish the visual identity.
-- **Don't** turn the project library into a dense dashboard or hide its core content behind JavaScript.
-- **Don't** invent accuracy scores, hosted demos, project results, or links to private repositories.
-
-
-### Owner-requested white lettering
-
-The light canvas is pale khaki (#e0d6bf), with white primary and supporting lettering in both themes. Headings, links, labels, and navigation use white; blue and pink remain on button fills, rules, focus indicators, and arrows. Light-theme lettering uses a crisp 1px dark keyline (#544733) so the glyphs remain legible against pale surfaces. This is an intentional owner-directed treatment; raw white-to-canvas contrast alone does not meet AA. Dark mode keeps its #181818 canvas and white lettering.
-
-Primary actions and selected filters use #391dc4 in light mode and #4b3494 in dark mode, both with white text. The hero action remains pink, with white keylined text. Hover fills use #302447 with white text. Selection uses blue with white text and no shadow.
+- **Don't** replace work with a promotional slogan, fabricated interface, or generic metric cards.
+- **Don't** turn editorial positions into scores or imply that captured forecasts promise future results.
+- **Don't** publish private source links or invent demonstrations and accuracy claims.
+- **Don't** add decorative shadows or image-generated artwork to establish the site's identity.
