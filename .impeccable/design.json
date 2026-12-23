@@ -199,6 +199,12 @@
       "sharp": "body and clothing",
       "sourceAsset": "assets/raev-portrait.png",
       "provenance": "assets/raev-portrait-motion-strong.png.json"
+    },
+    "pageShell": {
+      "width": "100%",
+      "margin": "0",
+      "bodyBackground": "var(--canvas)",
+      "description": "No exterior orange frame at any breakpoint; the warm gradient is confined to the hero."
     }
   },
   "components": [

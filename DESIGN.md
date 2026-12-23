@@ -111,7 +111,7 @@ Warm orange highlights sit on charcoal and stone; the hero keeps its orange/burg
 - **Stone / Warm Rule / Frame / Wash** (`muted`, `rule`, `frame`, `wash`): quiet copy, straight dividers, screenshot surrounds, and supporting panels.
 - **Tool Ground** (`tool-ground`): the technology strip. The footer is `#141110` with soft-white copy; evidence uses `#241b17`, `#ddc7ba` supporting text, and `#725a4a` rules.
 - The complete `light-*` roles apply under `html[data-theme='light']`. Default HTML and initialization use dark. The fixed hero, strip, evidence panel, and footer keep their warm dark composition.
-- The body gradient is `linear-gradient(140deg,#c14c24 0%,#a33d24 45%,#2a1719 100%)`. The hero combines `radial-gradient(ellipse at 38% 10%,#f25a22 0%,transparent 58%)` with `linear-gradient(110deg,#a83218 0%,#d4421d 38%,#711821 74%,#1d1014 100%)`. These gradients implement the supplied reference.
+- The body uses `var(--canvas)` with no exterior orange frame. The hero combines `radial-gradient(ellipse at 38% 10%,#f25a22 0%,transparent 58%)` with `linear-gradient(110deg,#a83218 0%,#d4421d 38%,#711821 74%,#1d1014 100%)`. These gradients implement the supplied reference.
 
 ## Typography
 
@@ -126,11 +126,11 @@ Warm orange highlights sit on charcoal and stone; the hero keeps its orange/burg
 
 ## Layout
 
-A centered `min(1360px,calc(100% - 5rem))` shell sits within the warm page background with 4rem vertical margins. Home's main spans that shell; project content uses 3.25rem horizontal insets. The home header is positioned within the hero, not sticky. Subpage main and header use `calc(100% - 5rem)` inside the shell.
+The shell spans the full viewport width with zero exterior margins at every breakpoint. Home's main spans that shell; project content uses 3.25rem horizontal insets. The home header is positioned within the hero, not sticky. Subpage main and header use `calc(100% - 5rem)` inside the shell.
 
 The desktop hero has a 760px minimum height. Copy starts 250px down with a 3.25rem left inset; the portrait is bottom-aligned at 54% left, 50% width and 86% height. A 250px statement column sits at 48% top and 3.25rem from the right. Four disciplines align along the bottom. The tool strip has an introduction plus four technology columns; the story uses two columns, a 5rem gap and 7rem vertical padding.
 
-At 1100px, major content insets become 2rem, header/subpage widths use 3rem subtraction, and the portrait becomes 55% wide at 55% left. At 760px the shell has 1rem margins, the hero is at least 860px tall, and its title starts at 170px. The portrait moves to 68% left, 84% width, 69% height, and 56px above the bottom. The supporting statement is left-aligned above the two-column disciplines. Tools become two columns, the story stacks, and work insets become 1.25rem. At 390px the shell margin becomes .5rem, title 46px, and portrait 98% wide at 73% left.
+At 1100px, major content insets become 2rem, header/subpage widths use 3rem subtraction, and the portrait becomes 55% wide at 55% left. At 760px the shell stays flush with the viewport, the hero is at least 860px tall, and its title starts at 170px. The portrait moves to 68% left, 84% width, 69% height, and 56px above the bottom. The supporting statement is left-aligned above the two-column disciplines. Tools become two columns, the story stacks, and work insets become 1.25rem. At 390px the shell stays flush with the viewport, the title becomes 46px, and the portrait becomes 98% wide at 73% left.
 
 Inherited structural breakpoints remain meaningful: at 1050px project tools stack and index actions move below their copy; at 680px prose and project-note grids stack and index thumbnails hide. Ordered index rows replace a repeated card grid. Captures use 16:9 aspect ratios. Featured sections separate by 5rem, reducing to 3.5rem at 680px. Preserve readable source/detail content at all sizes.
 
