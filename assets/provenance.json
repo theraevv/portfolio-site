@@ -1,0 +1,46 @@
+{
+  "type": "interface screenshots",
+  "source": "Captured directly from the owner\u2019s public deployed applications with the browser screenshot API; no interface values or imagery were fabricated.",
+  "captured": "2026-12-23",
+  "files": {
+    "touchline.jpg": {
+      "url": "https://touchline-football-phi.vercel.app/",
+      "state": "Overview"
+    },
+    "touchline-analysis.jpg": {
+      "url": "https://touchline-football-phi.vercel.app/",
+      "state": "Team analysis, default team"
+    },
+    "market-chart.jpg": {
+      "url": "https://market-cartridge.vercel.app/",
+      "state": "AAPL 1-day preset forecast generated for screenshot; displayed results belong to that run."
+    },
+    "bakery.jpg": {
+      "url": "https://epongs-bakery.vercel.app/",
+      "state": "Homepage"
+    },
+    "raev-portrait.png": {
+      "source": "User-provided black-and-white outdoor portrait.",
+      "edit": "Built-in imagegen background extraction. Background removed, cropped above the head to upper thighs. Face, hairstyle, pose, clothing, and monochrome appearance requested preserved.",
+      "background": "Transparent alpha verified. CSS supplies the warm hero color treatment.",
+      "generator": "image_gen built-in tool",
+      "date": "2026-12-23"
+    },
+    "raev-portrait-motion.png": {
+      "source": "Derived from the owner-supplied portrait cutout raev-portrait.png.",
+      "edit": "Built-in imagegen targeted edit: horizontal camera-style motion blur and subtle ghost trails on head, hair, face and ears only; tapered at neck. Body, clothing and pose requested preserved sharp.",
+      "background": "Transparent alpha verified.",
+      "effect": "Static photographic motion blur, not animation.",
+      "generator": "image_gen built-in tool",
+      "date": "2026-12-23"
+    },
+    "raev-portrait-motion-strong.png": {
+      "source": "Derived from the previous motion-blurred portrait of the owner.",
+      "edit": "Built-in imagegen targeted edit: substantially stronger horizontal motion smear and softness across head, hair, ears and face, obscuring eye/nose/mouth detail; transition into neck. Body and clothing requested retained sharp.",
+      "background": "Transparent alpha verified.",
+      "effect": "Static photographic head-blur treatment, not an animation.",
+      "generator": "image_gen built-in tool",
+      "date": "2026-12-23"
+    }
+  }
+}

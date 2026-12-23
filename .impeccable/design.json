@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-23T04:31:47.637790+00:00",
+  "title": "Design System: Raevfolio",
+  "extensions": {
+    "colorMeta": {
+      "canvas": {
+        "canonical": "#0c0c0c",
+        "displayName": "Canvas",
+        "role": "default dark / fixed surface"
+      },
+      "paper": {
+        "canonical": "#191715",
+        "displayName": "Paper",
+        "role": "default dark / fixed surface"
+      },
+      "ink": {
+        "canonical": "#f7f5f1",
+        "displayName": "Ink",
+        "role": "default dark / fixed surface"
+      },
+      "muted": {
+        "canonical": "#b9b4b0",
+        "displayName": "Muted",
+        "role": "default dark / fixed surface"
+      },
+      "rule": {
+        "canonical": "#48413c",
+        "displayName": "Rule",
+        "role": "default dark / fixed surface"
+      },
+      "action": {
+        "canonical": "#ff9b63",
+        "displayName": "Action",
+        "role": "default dark / fixed surface"
+      },
+      "action-ink": {
+        "canonical": "#21120b",
+        "displayName": "Action Ink",
+        "role": "default dark / fixed surface"
+      },
+      "frame": {
+        "canonical": "#1b1917",
+        "displayName": "Frame",
+        "role": "default dark / fixed surface"
+      },
+      "wash": {
+        "canonical": "#1b1816",
+        "displayName": "Wash",
+        "role": "default dark / fixed surface"
+      },
+      "focus": {
+        "canonical": "#ffc09c",
+        "displayName": "Focus",
+        "role": "default dark / fixed surface"
+      },
+      "hero-white": {
+        "canonical": "#fff9f4",
+        "displayName": "Hero White",
+        "role": "default dark / fixed surface"
+      },
+      "tool-ground": {
+        "canonical": "#141414",
+        "displayName": "Tool Ground",
+        "role": "default dark / fixed surface"
+      },
+      "light-canvas": {
+        "canonical": "#f2ece6",
+        "displayName": "Light Canvas",
+        "role": "optional light theme"
+      },
+      "light-paper": {
+        "canonical": "#fffaf5",
+        "displayName": "Light Paper",
+        "role": "optional light theme"
+      },
+      "light-ink": {
+        "canonical": "#241714",
+        "displayName": "Light Ink",
+        "role": "optional light theme"
+      },
+      "light-muted": {
+        "canonical": "#6b5142",
+        "displayName": "Light Muted",
+        "role": "optional light theme"
+      },
+      "light-rule": {
+        "canonical": "#b6a08e",
+        "displayName": "Light Rule",
+        "role": "optional light theme"
+      },
+      "light-action": {
+        "canonical": "#a33712",
+        "displayName": "Light Action",
+        "role": "optional light theme"
+      },
+      "light-action-ink": {
+        "canonical": "#ffffff",
+        "displayName": "Light Action Ink",
+        "role": "optional light theme"
+      },
+      "light-frame": {
+        "canonical": "#dfd1c5",
+        "displayName": "Light Frame",
+        "role": "optional light theme"
+      },
+      "light-wash": {
+        "canonical": "#e8ddd3",
+        "displayName": "Light Wash",
+        "role": "optional light theme"
+      },
+      "light-focus": {
+        "canonical": "#8c2c0c",
+        "displayName": "Light Focus",
+        "role": "optional light theme"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero title."
+      },
+      "project-title": {
+        "displayName": "Project title",
+        "purpose": "Featured project headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Main reading text."
+      },
+      "project-description": {
+        "displayName": "Project description",
+        "purpose": "Featured application descriptions."
+      },
+      "action": {
+        "displayName": "Action",
+        "purpose": "Project and contact links."
+      }
+    },
+    "shadows": [
+      {
+        "name": "capture-flat",
+        "value": "none",
+        "purpose": "Linked screenshot images explicitly remove the prior shadow."
+      }
+    ],
+    "motion": [
+      {
+        "name": "scroll",
+        "value": "smooth",
+        "purpose": "Document navigation; auto under prefers-reduced-motion:reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "reference-tablet",
+        "value": "1100px"
+      },
+      {
+        "name": "project-tablet",
+        "value": "1050px"
+      },
+      {
+        "name": "reference-mobile",
+        "value": "760px"
+      },
+      {
+        "name": "project-mobile",
+        "value": "680px"
+      },
+      {
+        "name": "compact",
+        "value": "390px"
+      }
+    ],
+    "themes": {
+      "default": "dark",
+      "storageKey": "raev-portfolio-theme",
+      "lightSelector": "html[data-theme='light']"
+    },
+    "portrait": {
+      "asset": "assets/raev-portrait.png",
+      "provenance": "assets/provenance.json",
+      "blendMode": "multiply",
+      "filter": "contrast(1.12) brightness(.88)",
+      "mask": "linear-gradient(#000 0%,#000 92%,transparent 100%)",
+      "description": "Background-extraction derivative of the supplied photo. Warm treatment is CSS."
+    },
+    "componentStatePolicy": "Snippets quote shipped structure and styling. Hover and active variants are included only where the implementation defines them; no invented variants or tonal ramps. Snippets are documentation, not interactive replicas.",
+    "focus": {
+      "default": "3px solid var(--focus)",
+      "offset": "5px",
+      "heroException": "Home header controls and hero links use outline-color:#fff9f4 in both themes.",
+      "homeThemeToggle": "color:#fff9f4"
+    },
+    "heroPortraitTreatment": {
+      "asset": "assets/raev-portrait-motion-strong.png",
+      "effect": "strong static horizontal head blur obscuring facial detail",
+      "sharp": "body and clothing",
+      "sourceAsset": "assets/raev-portrait.png",
+      "provenance": "assets/raev-portrait-motion-strong.png.json"
+    }
+  },
+  "components": [
+    {
+      "name": "Header contact",
+      "kind": "button",
+      "refersTo": "header-contact",
+      "description": "Actual cream mail contact pill with circular arrow.",
+      "html": "<a class=\"ds-component ds-contact\" href=\"mailto:raev.epong@outlook.com\">Get in touch<span><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14m-6-6 6 6-6 6\"/></svg></span></a>",
+      "css": ".ds-contact{display:inline-flex;align-items:center;gap:.75rem;padding:.35rem .4rem .35rem 1rem;background:#fff9f4;color:#251810;border-radius:999px;font:650 12px/1.65 \"Public Sans\",sans-serif;text-decoration:none;min-height:44px}.ds-contact>span{display:grid;place-items:center;width:32px;height:32px;background:#bd4518;color:#fff;border-radius:50%}.ds-contact svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7}.ds-contact:hover{text-decoration-thickness:2px}.ds-component:focus-visible{outline:3px solid #fff9f4;outline-offset:5px}"
+    },
+    {
+      "name": "Solid contact link",
+      "kind": "button",
+      "refersTo": "solid-link",
+      "description": "Actual orange pill used in the story contact route.",
+      "html": "<a class=\"ds-component ds-solid\" href=\"mailto:raev.epong@outlook.com\">Get in touch</a>",
+      "css": ".ds-solid{display:inline-flex;min-height:46px;align-items:center;justify-content:center;background:#ff9b63;color:#21120b;padding:.6rem 1.1rem;border-radius:999px;font:600 14px/1.65 \"Public Sans\",sans-serif;text-decoration:none}.ds-solid:hover{text-decoration:underline}.ds-component:focus-visible{outline:3px solid #ffc09c;outline-offset:5px}"
+    },
+    {
+      "name": "Main navigation",
+      "kind": "nav",
+      "description": "Actual page links and current-page underline.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Main navigation\"><a class=\"ds-component\" href=\"./index.html\" aria-current=\"page\">Home</a><a class=\"ds-component\" href=\"./projects.html\">Projects</a><a class=\"ds-component\" href=\"./about.html\">About</a></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:1.75rem;color:#fff9f4;font:400 13px/1.65 \"Public Sans\",sans-serif}.ds-nav a{display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:none}.ds-nav a[aria-current=\"page\"]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.55em}.ds-nav a:hover{text-decoration-thickness:2px}.ds-component:focus-visible{outline:3px solid #fff9f4;outline-offset:5px}"
+    },
+    {
+      "name": "Capture choices",
+      "kind": "button",
+      "description": "Actual Touchline preview pills; selection is exposed through aria-pressed.",
+      "html": "<div class=\"ds-choices\" role=\"group\" aria-label=\"Choose Touchline interface preview\"><button class=\"ds-component\" type=\"button\" aria-pressed=\"true\">Overview</button><button class=\"ds-component\" type=\"button\" aria-pressed=\"false\">Team analysis</button></div>",
+      "css": ".ds-choices{display:flex;gap:.4rem;padding-bottom:1rem}.ds-choices button{border:1px solid #b9b4b0;border-radius:999px;background:transparent;color:#f7f5f1;font:400 12px/1.65 \"Public Sans\",sans-serif;padding:.4rem .85rem;min-height:44px;cursor:pointer}.ds-choices button[aria-pressed=\"true\"]{background:#ff9b63;color:#21120b;border-color:#ff9b63}.ds-component:focus-visible{outline:3px solid #ffc09c;outline-offset:5px}"
+    },
+    {
+      "name": "Native project disclosure",
+      "kind": "custom",
+      "description": "Actual Touchline approach and limitation disclosure.",
+      "html": "<details class=\"ds-details\"><summary class=\"ds-component\">Inside the project<span class=\"ds-sr-only\">: Touchline</span><span class=\"ds-mark\" aria-hidden=\"true\"></span></summary><div class=\"ds-detail-body\"><p>Combines XGBoost, Random Forest, and MLP outcome models with Poisson goal projections. The interface includes team analysis, scoreline probabilities, and evaluation metrics from a chronological holdout.</p><p class=\"ds-limitation\">Results-only data has coverage gaps. Model agreement is not calibrated certainty, and squad-value features are inactive in the supplied models.</p><p class=\"ds-source-status\">Private source</p></div></details>",
+      "css": ".ds-details{font:400 14px/1.65 \"Public Sans\",sans-serif;color:#f7f5f1}.ds-details summary{display:flex;gap:1.5rem;justify-content:space-between;align-items:center;min-height:44px;list-style:none;cursor:pointer;font-size:13px;font-weight:600}.ds-details summary::-webkit-details-marker{display:none}.ds-mark{flex:none;width:18px;height:18px;position:relative}.ds-mark::before,.ds-mark::after{content:\"\";position:absolute;background:currentColor;left:3px;right:3px;top:8px;height:2px}.ds-mark::after{transform:rotate(90deg)}.ds-details[open] .ds-mark::after{transform:none}.ds-detail-body{padding:.85rem 0 1rem}.ds-limitation{color:#b9b4b0}.ds-component:focus-visible{outline:3px solid #ffc09c;outline-offset:5px}.ds-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}.ds-source-status{font-size:12px;color:#b9b4b0}"
+    },
+    {
+      "name": "Project search",
+      "kind": "input",
+      "refersTo": "search",
+      "description": "Labeled index search field from the shipped project tools.",
+      "html": "<div class=\"ds-search\"><label for=\"ds-project-search\">Find a project</label><input class=\"ds-component\" id=\"ds-project-search\" type=\"search\" placeholder=\"Search name, tool, or topic\" autocomplete=\"off\"></div>",
+      "css": ".ds-search{font:400 12px/1.65 \"Public Sans\",sans-serif;color:#b9b4b0}.ds-search label{display:block;margin-bottom:.3rem}.ds-search input{box-sizing:border-box;width:100%;min-width:0;min-height:44px;padding:.5rem .75rem;background:#191715;color:#f7f5f1;border:1px solid #48413c;border-radius:6px;font:400 13px/1.65 \"Public Sans\",sans-serif;caret-color:#ff9b63}.ds-search input::placeholder{color:#b9b4b0;opacity:1}.ds-component:focus-visible{outline:3px solid #ffc09c;outline-offset:5px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Warm Portrait Portfolio",
+    "overview": "The user-pinned orange and burgundy reference sets the visual direction: a warm photographic introduction, oversized white type, generous rounded lower corners, and a dark project collection. Raev's own monochrome portrait supplies the identity. The greeting and Data & AI Professional title sit to the left, the portrait occupies the center, and a factual application-development statement sits to the right.\n\nThe transparent portrait derivative comes from background extraction of the supplied photograph, preserving the requested identity, pose, hairstyle, and clothing. CSS supplies the warmth, contrast, blend, and lower-edge mask. Real application screenshots carry the project evidence below the introduction. The technology strip names actual repository tools rather than implying client relationships. This explicit reference replacement supersedes the earlier exhibition direction; no catalog seed or automated composition gate is claimed.",
+    "keyCharacteristics": [
+      "Warm orange-to-burgundy photographic hero with large white Public Sans type.",
+      "A personal portrait, rounded section edges, pill actions, and dark tonal surfaces.",
+      "Real application captures and an ordered twelve-project collection.",
+      "Static content and native disclosures with progressive interactive controls."
+    ],
+    "rules": [],
+    "dos": [
+      "Do use the supplied portrait derivative and retain its provenance alongside real application captures.",
+      "Do use Public Sans for every active type role and preserve the large white hero title.",
+      "Do preserve the twelve-project order and factual tools, source status, captions, and limitations.",
+      "Do retain visible keyboard focus, native disclosures, descriptive image alternatives, and complete content without JavaScript."
+    ],
+    "donts": [
+      "Don't invent client logos, testimonials, service claims, accuracy figures, or private source links.",
+      "Don't replace Raev's portrait with a stock or invented person or treat the CSS blend as an edit to the raw photograph.",
+      "Don't restore the superseded cool default palette or a second active display family.",
+      "Don't add ornamental card shadows, fabricated component variants, or synthetic palette ramps."
+    ]
+  }
+}
