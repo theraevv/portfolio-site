@@ -232,3 +232,13 @@ h1,h2,h3 { letter-spacing:-.03em; }
 
 
 .reference-home #theme-toggle { color:#fff9f4; } .reference-home .site-header :focus-visible,.home-hero a:focus-visible { outline-color:#fff9f4; }
+
+.contact-section { display:grid; grid-template-columns:1fr 1fr; gap:3rem; padding:3rem 0 5rem; border-top:1px solid var(--rule); }
+.contact-section h2 { font-size:clamp(32px,3.5vw,48px); line-height:1.12; }
+.contact-section p { color:var(--muted); max-width:48ch; }
+.contact-actions { display:flex; flex-wrap:wrap; align-items:center; gap:1rem 1.5rem; margin-top:1.5rem; }
+.contact-actions>a { min-height:44px; display:inline-flex; align-items:center; }
+@media(max-width:680px) { .contact-section { grid-template-columns:1fr; gap:1.25rem; padding:2rem 0 3rem; } }
+
+.contact-section:focus-visible { outline:none; }
+.contact-section:focus-visible h2 { text-decoration:underline; text-decoration-color:var(--focus); text-decoration-thickness:2px; text-underline-offset:.2em; }

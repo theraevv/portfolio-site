@@ -171,3 +171,10 @@ Theme, preview switching, and filters are revealed only after initialization. Wi
 - **Don't** add ornamental card shadows, fabricated component variants, or synthetic palette ramps.
 
 The current hero portrait uses `assets/raev-portrait-motion-strong.png`: a strong static sideways motion-blur treatment obscuring facial detail and confined to the head, with sharp clothing and body. CSS still provides the warm blend and lower fade. The unblurred cutout is retained as the source. This is a photograph treatment rather than automatic UI motion.
+
+
+## Contact navigation
+
+Every “Get in touch” action links to `about.html#contact`. The About contact section supplies direct email and LinkedIn links. With JavaScript, a cross-page contact click loads About at its top using a temporary `contact=1` query, replaces that query with `#contact`, and scrolls to the section after the page and embedded font are ready. Same-page clicks scroll directly. Focus moves to the contact section with `preventScroll` before the scroll, preserving the reading position for keyboard users. Native links remain functional without JavaScript and modified clicks keep their browser behavior.
+
+The only new motion is this user-triggered navigation scroll, which explains the location of contact options on About. It uses native browser smooth scrolling with no animation library or ongoing effects. Reduced motion uses an immediate jump. The URL ends at `about.html#contact` without a temporary query. The section uses a two-column rule-separated layout and stacks below 680px. Its focus indicator underlines the heading in the focus color rather than framing the whole section.

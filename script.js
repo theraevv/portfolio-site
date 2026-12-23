@@ -19,6 +19,43 @@
       try { localStorage.setItem('raev-portfolio-theme', theme); } catch { /* Theme works in memory without storage. */ }
     });
   }
+  const contactSection = document.getElementById('contact');
+  function scrollToContact() {
+    if (!contactSection) return;
+    contactSection.focus({ preventScroll: true });
+    contactSection.scrollIntoView({
+      behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
+      block: 'start'
+    });
+  }
+  document.querySelectorAll('[data-contact-link]').forEach(link => {
+    link.addEventListener('click', event => {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const destination = new URL(link.href);
+      if (destination.origin !== location.origin) return;
+      event.preventDefault();
+      if (destination.pathname === location.pathname && contactSection) {
+        if (location.hash !== '#contact') history.pushState(null, '', destination.href);
+        scrollToContact();
+      } else {
+        // Load About at the top so the contact scroll remains visible across pages.
+        destination.hash = '';
+        destination.searchParams.set('contact', '1');
+        location.assign(destination.href);
+      }
+    });
+  });
+  const contactArrival = new URL(location.href);
+  if (contactSection && contactArrival.searchParams.get('contact') === '1') {
+    contactArrival.searchParams.delete('contact');
+    contactArrival.hash = 'contact';
+    history.replaceState(null, '', contactArrival.href);
+    const arrive = () => document.fonts.ready.then(() => {
+      requestAnimationFrame(() => requestAnimationFrame(scrollToContact));
+    });
+    if (document.readyState === 'complete') arrive();
+    else window.addEventListener('load', arrive, { once: true });
+  }
   const preview = document.getElementById('touchline-preview');
   if (preview) {
     const group = document.querySelector('.capture-controls');
