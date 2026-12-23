@@ -2,11 +2,11 @@
   const year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
   const themeToggle = document.getElementById('theme-toggle');
-  let theme = 'light';
-  try { const stored = localStorage.getItem('theme'); if (stored === 'light' || stored === 'dark') theme = stored; } catch { /* Storage is optional. */ }
+  let theme = 'dark';
+  try { const stored = localStorage.getItem('raev-portfolio-theme'); if (stored === 'light' || stored === 'dark') theme = stored; } catch { /* Storage is optional. */ }
   function applyTheme() {
     document.documentElement.dataset.theme = theme;
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#171b1e' : '#edf2f5');
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#0c0c0c' : '#f2ece6');
     if (themeToggle) {
       themeToggle.textContent = theme === 'dark' ? 'Light theme' : 'Dark theme';
     }
@@ -16,7 +16,7 @@
     themeToggle.hidden = false;
     themeToggle.addEventListener('click', () => {
       theme = theme === 'dark' ? 'light' : 'dark'; applyTheme();
-      try { localStorage.setItem('theme', theme); } catch { /* Theme works in memory without storage. */ }
+      try { localStorage.setItem('raev-portfolio-theme', theme); } catch { /* Theme works in memory without storage. */ }
     });
   }
   const preview = document.getElementById('touchline-preview');

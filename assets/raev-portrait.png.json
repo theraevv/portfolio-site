@@ -1,0 +1,7 @@
+{
+  "source": "User-provided black-and-white outdoor portrait.",
+  "edit": "Built-in imagegen background extraction. Background removed, cropped above the head to upper thighs. Face, hairstyle, pose, clothing, and monochrome appearance requested preserved.",
+  "background": "Transparent alpha verified. CSS supplies the warm hero color treatment.",
+  "generator": "image_gen built-in tool",
+  "date": "2026-12-23"
+}
