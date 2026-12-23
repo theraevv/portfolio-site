@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-22T14:22:31.046Z",
+  "title": "Design System: Raevfolio",
+  "extensions": {
+    "colorMeta": {
+      "bg": {
+        "role": "neutral",
+        "displayName": "Charcoal Canvas",
+        "canonical": "#181818"
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Charcoal Surface",
+        "canonical": "#232323"
+      },
+      "surface-2": {
+        "role": "neutral",
+        "displayName": "Raised Tone",
+        "canonical": "#303030"
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Dark Separator",
+        "canonical": "#888888"
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Dark Foreground",
+        "canonical": "#f4efdf"
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Dark Supporting Text",
+        "canonical": "#c8c4bc"
+      },
+      "accent": {
+        "role": "accent",
+        "displayName": "Soft Violet",
+        "canonical": "#c0a8ff"
+      },
+      "accent-2": {
+        "role": "accent",
+        "displayName": "Pixel Pink",
+        "canonical": "#ff92d1"
+      },
+      "button-text": {
+        "role": "neutral",
+        "displayName": "Dark Button Text",
+        "canonical": "#171025"
+      },
+      "light-bg": {
+        "role": "neutral",
+        "displayName": "Khaki Canvas",
+        "canonical": "#c3b091"
+      },
+      "light-surface": {
+        "role": "neutral",
+        "displayName": "Khaki Surface",
+        "canonical": "#ded2b9"
+      },
+      "light-surface-2": {
+        "role": "neutral",
+        "displayName": "Muted Rose Surface",
+        "canonical": "#d8c5ba"
+      },
+      "light-line": {
+        "role": "neutral",
+        "displayName": "Light Separator",
+        "canonical": "#786c58"
+      },
+      "light-text": {
+        "role": "neutral",
+        "displayName": "Light Foreground",
+        "canonical": "#1c1915"
+      },
+      "light-muted": {
+        "role": "neutral",
+        "displayName": "Light Supporting Text",
+        "canonical": "#4b4238"
+      },
+      "light-accent": {
+        "role": "accent",
+        "displayName": "Electric Blue",
+        "canonical": "#391dc4"
+      },
+      "light-accent-2": {
+        "role": "accent",
+        "displayName": "Deep Berry",
+        "canonical": "#79224c"
+      },
+      "light-button-text": {
+        "role": "neutral",
+        "displayName": "Light Button Text",
+        "canonical": "#ffffff"
+      },
+      "hero-action-bg": {
+        "role": "accent",
+        "displayName": "Hot Pink",
+        "canonical": "#fa4eb2"
+      },
+      "hero-action-text": {
+        "role": "accent",
+        "displayName": "Ink Violet",
+        "canonical": "#26116b"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Oversized centered homepage headline."
+      },
+      "subtitle": {
+        "displayName": "Subtitle",
+        "purpose": "Secondary homepage display line."
+      },
+      "page-title": {
+        "displayName": "Page title",
+        "purpose": "Projects and About introductions."
+      },
+      "project-title": {
+        "displayName": "Project title",
+        "purpose": "Project library entry headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading copy and base controls."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Project metadata, notes, summaries, and count."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "scroll-behavior",
+        "value": "smooth",
+        "purpose": "Anchor scrolling; auto under prefers-reduced-motion:reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "medium",
+        "value": "900px",
+        "query": "(max-width:900px)"
+      },
+      {
+        "name": "small",
+        "value": "680px",
+        "query": "(max-width:680px)"
+      }
+    ],
+    "focus": {
+      "value": "3px solid var(--accent-2)",
+      "offset": "5px",
+      "projectChoiceOffset": "-6px",
+      "targetValue": "2px solid var(--accent-2)",
+      "targetOffset": "10px",
+      "smallTargetOffset": "5px"
+    },
+    "theme": {
+      "defaultCSS": "dark",
+      "initialEnhanced": "light",
+      "storageKey": "theme",
+      "lightClass": "body.light",
+      "note": "Valid persisted choice wins; storage failure does not prevent theme use."
+    },
+    "rampProvenance": "Synthesized HSL panel ramps with reduced saturation at ends; canonical values come from final CSS overrides. Ramps are metadata, not additional implemented CSS tokens.",
+    "snippetNotes": "Snippets use the real CSS custom-property names with literal light-theme fallbacks. Active selectors retain incumbent appearance; source has no distinct pressed treatment. Font availability uses embedded site faces when present and monospace fallback otherwise."
+  },
+  "components": [
+    {
+      "name": "Primary Action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Solid contact and project action.",
+      "html": "<a class=\"ds-cta\" href=\"#contact\">Email Raev</a>",
+      "css": ".ds-cta{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;display:inline-flex;justify-content:center;align-items:center;min-height:50px;padding:.85rem 1.5rem;background:var(--accent,#391dc4);color:var(--button-text,#ffffff);font-weight:700;line-height:1.1;text-decoration:none;border:2px solid var(--accent,#391dc4)}.ds-cta:hover{background:var(--bg,#c3b091);color:var(--accent,#391dc4)}.ds-cta:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-cta:active{font-weight:700}"
+    },
+    {
+      "name": "Hero Action",
+      "kind": "button",
+      "refersTo": "button-hero",
+      "description": "Pink homepage project action.",
+      "html": "<a class=\"ds-hero-cta\" href=\"#projects\">Explore projects</a>",
+      "css": ".ds-hero-cta{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:.85rem 1.5rem;background:#fa4eb2;border:2px solid #fa4eb2;color:#26116b;font-weight:700;line-height:1.1;text-decoration:none}.ds-hero-cta:hover{background:var(--bg,#c3b091);color:var(--accent,#391dc4)}.ds-hero-cta:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-hero-cta:active{font-weight:700}"
+    },
+    {
+      "name": "Text Link",
+      "kind": "button",
+      "description": "Secondary accent link.",
+      "html": "<a class=\"ds-link\" href=\"#contact\">Get in touch</a>",
+      "css": ".ds-link{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;display:inline-block;padding:.7rem 0;color:var(--accent-2,#79224c);text-underline-offset:.25em;text-decoration-thickness:1px}.ds-link:hover{color:var(--accent,#391dc4)}.ds-link:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-link:active{text-decoration-thickness:1px}"
+    },
+    {
+      "name": "Theme Control",
+      "kind": "button",
+      "description": "Mode-switching underlined text control.",
+      "html": "<button class=\"ds-theme\" type=\"button\" aria-label=\"Switch to dark mode\">Dark mode</button>",
+      "css": ".ds-theme{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;font-size:23px;min-height:44px;padding:.5rem 0 .5rem 1rem;border:0;background:transparent;color:var(--text,#1c1915);text-decoration:underline;text-underline-offset:.2em;cursor:pointer}.ds-theme:hover{border-color:var(--accent,#391dc4)}.ds-theme:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-theme:active{background:transparent}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "description": "Current page indicated with text and underline.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Main navigation\"><a href=\"#home\">Home</a><a href=\"#projects\" aria-current=\"page\">Projects</a><a href=\"#about\">About</a></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:2rem}.ds-nav a{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;display:inline-flex;align-items:center;min-height:44px;font-size:27px;color:var(--muted,#4b4238);text-decoration:none}.ds-nav a:hover,.ds-nav a[aria-current='page']{color:var(--accent,#391dc4)}.ds-nav a[aria-current='page']{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.6em}.ds-nav a:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-nav a:active{color:var(--accent,#391dc4)}"
+    },
+    {
+      "name": "Category Filter",
+      "kind": "chip",
+      "refersTo": "filter",
+      "description": "Unselected category button.",
+      "html": "<button class=\"ds-filter\" type=\"button\" aria-pressed=\"false\">Data analytics</button>",
+      "css": ".ds-filter{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;min-height:44px;padding:.5rem 1rem;font-size:23px;color:var(--muted,#4b4238);background:transparent;border:1px solid var(--line,#786c58);cursor:pointer}.ds-filter:hover{border-color:var(--accent,#391dc4)}.ds-filter:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-filter:active{background:transparent}"
+    },
+    {
+      "name": "Selected Category Filter",
+      "kind": "chip",
+      "refersTo": "filter-selected",
+      "description": "Selected category carried by aria-pressed.",
+      "html": "<button class=\"ds-filter-selected\" type=\"button\" aria-pressed=\"true\">All projects</button>",
+      "css": ".ds-filter-selected{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;min-height:44px;padding:.5rem 1rem;font-size:23px;font-weight:700;color:var(--button-text,#ffffff);background:var(--accent,#391dc4);border:1px solid var(--accent,#391dc4);cursor:pointer}.ds-filter-selected:hover{border-color:var(--accent,#391dc4)}.ds-filter-selected:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-filter-selected:active{font-weight:700}"
+    },
+    {
+      "name": "Search Input",
+      "kind": "input",
+      "refersTo": "search",
+      "description": "Visible label with square search field.",
+      "html": "<label class=\"ds-label\" for=\"ds-search\">Find a project</label><input class=\"ds-search\" id=\"ds-search\" type=\"search\" placeholder=\"Search name, tool, or topic\">",
+      "css": ".ds-label{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;color:var(--text,#1c1915);display:block}.ds-search{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;width:100%;max-width:420px;min-height:46px;padding:.6rem .85rem;font-size:24px;border:1px solid var(--line,#786c58);background:var(--surface,#ded2b9);color:var(--text,#1c1915);caret-color:var(--accent,#391dc4);border-radius:0}.ds-search::placeholder{color:var(--muted,#4b4238);opacity:1}.ds-search:hover{border-color:var(--line,#786c58)}.ds-search:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-search:active{background:var(--surface,#ded2b9)}"
+    },
+    {
+      "name": "Native Project Disclosure",
+      "kind": "custom",
+      "refersTo": "disclosure",
+      "description": "Keyboard-operable details panel.",
+      "html": "<details class=\"ds-details\"><summary>Project details<span class=\"ds-sr\">: Touchline</span></summary><div class=\"ds-copy\"><p>Explores team form, matchups, and model predictions.</p></div></details>",
+      "css": ".ds-details{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;margin-top:.5rem;color:var(--text,#1c1915)}.ds-details summary{width:fit-content;min-height:44px;padding:.5rem .25rem .5rem 0;font-size:22px;cursor:pointer}.ds-details summary:hover{color:var(--accent,#391dc4)}.ds-details summary:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;}.ds-details summary:active{cursor:pointer}.ds-copy{margin-top:.5rem;padding:1rem 1.5rem;max-width:78ch;background:var(--surface,#ded2b9);color:var(--muted,#4b4238);font-size:24px}.ds-copy p{margin:0}.ds-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}"
+    },
+    {
+      "name": "Project Choice",
+      "kind": "card",
+      "description": "Linked title, category, and inline arrow.",
+      "html": "<a class=\"ds-choice\" href=\"#touchline\"><span>Touchline</span><small>Machine learning</small><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14m-6-6 6 6-6 6\"/></svg></a>",
+      "css": ".ds-choice{font-family:var(--body,'VT323',monospace);font-size:25px;line-height:1.35;box-sizing:border-box;display:grid;grid-template-columns:1fr 24px;gap:.35rem 1rem;padding:1.25rem 0;border-top:2px solid var(--accent,#391dc4);border-bottom:1px solid var(--line,#786c58);color:var(--text,#1c1915);text-decoration:none}.ds-choice>span{font:500 27px/1.15 var(--display,'Pixelify Sans',monospace)}.ds-choice small{grid-row:2;font-size:22px;color:var(--muted,#4b4238)}.ds-choice svg{grid-column:2;grid-row:1/3;width:24px;height:24px;align-self:center;fill:none;stroke:var(--accent,#391dc4);stroke-width:1.5}.ds-choice:hover{background:var(--surface-2,#d8c5ba);color:var(--accent,#391dc4)}.ds-choice:focus-visible{outline:3px solid var(--accent-2,#79224c);outline-offset:5px;outline-offset:-6px}.ds-choice:active{border-top-color:var(--accent,#391dc4)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Pixel Project Library",
+    "overview": "Oversized pixel lettering supplies the identity; the khaki canvas, electric blue, and pink keep the portfolio open and playful. Typography leads the composition, with generous space around the headline and restrained rules separating project choices.\n\nThis is a portfolio for employers and clients to explore real work. Its arcade character comes from embedded pixel fonts and color, while readable descriptions, direct links, and native disclosures keep the interaction familiar. The latest user-supplied visual reference supersedes the earlier navy/lime direction.",
+    "keyCharacteristics": [
+      "Oversized Pixelify Sans display with VT323 throughout supporting text.",
+      "Khaki, electric blue, and pink in light mode; violet and pink on charcoal black.",
+      "Flat, square-edged surfaces and thin structural rules.",
+      "Real project descriptions and progressively enhanced navigation."
+    ],
+    "rules": [
+      {
+        "name": "The Theme Pair Rule",
+        "body": "Apply foreground and surface roles from the same theme; preserve the explicit pink hero-action exception.",
+        "section": "colors"
+      },
+      {
+        "name": "The Pixel Voice Rule",
+        "body": "Keep display, navigation, controls, and reading text within the two embedded pixel families.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do use Pixelify Sans for major headings and VT323 for supporting text and controls.",
+      "Do use the paired light and dark color roles, retaining the hot-pink hero action.",
+      "Do preserve the oversized centered homepage headline and three direct project choices.",
+      "Do keep the library readable as vertical entries with native details and real search results.",
+      "Do retain keyboard focus, visible labels, usable links without JavaScript, and reduced-motion support.",
+      "Do distinguish public source links from authorized summaries of private work."
+    ],
+    "donts": [
+      "Don't reintroduce the superseded navy/lime identity or replace pixel body typography with a generic sans.",
+      "Don't add shadows, pill controls, or decorative rasters to establish the visual identity.",
+      "Don't turn the project library into a dense dashboard or hide its core content behind JavaScript.",
+      "Don't invent accuracy scores, hosted demos, project results, or links to private repositories."
+    ]
+  }
+}

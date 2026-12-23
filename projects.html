@@ -1,77 +1,75 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Projects page featuring machine learning solutions for real-world problems with clean interfaces and practical outcomes." />
-    <title>Projects | Raevfolio</title>
-    <link rel="stylesheet" href="./styles.css" />
-  </head>
-  <body>
-    <div class="grain" aria-hidden="true"></div>
-    <header class="site-header">
-      <a href="./index.html" class="brand" aria-label="Raevfolio home">RAEV.EXE</a>
-      <nav class="main-nav" aria-label="Main navigation">
-        <a href="./index.html">Home</a>
-        <a href="./projects.html" aria-current="page">Projects</a>
-        <a href="./about.html">About</a>
-      </nav>
-      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle color theme">Light mode</button>
-    </header>
-    <main>
-      <section class="section hero hero--compact">
-        <h1>PROJECTS</h1>
-        <p class="lead">Machine learning notebooks, interactive dashboards, and web apps.</p>
-      </section>
-      <section class="section project-section" aria-labelledby="featured-work">
-        <div class="section-head"><h2 id="featured-work">FEATURED WORK</h2></div>
-        <div class="cards-grid">
-          <article class="project-card project-summary">
-            <p class="project-stack">Next.js · TypeScript · Supabase</p>
-            <h3 class="card-title">Epong’s Bakery</h3>
-            <p class="card-desc">A bilingual storefront for a local bakery, with a product catalog customers can browse and a dashboard the owner can use to update products and photos.</p>
-            <div class="project-actions">
-              <a href="https://epongs-bakery.vercel.app/">Visit bakery site</a>
-              <a href="https://github.com/theraevv/epongs-bakery">View bakery source</a>
-            </div>
-          </article>
-          <article class="project-card project-summary">
-            <p class="project-stack">Python · scikit-learn · Random Forest</p>
-            <h3 class="card-title">Crop Recommendation</h3>
-            <p class="card-desc">An experimental classifier that suggests crops using soil nutrients, pH, temperature, humidity, and rainfall.</p>
-            <div class="project-actions">
-              <a href="https://github.com/theraevv/Machine-Learning-Projects/blob/main/Crop%20Recomendation/index.ipynb">View crop notebook</a>
-            </div>
-          </article>
-          <article class="project-card project-summary">
-            <p class="project-stack">Python · scikit-learn · TF-IDF</p>
-            <h3 class="card-title">News Sentiment Analysis</h3>
-            <p class="card-desc">An NLP project that preprocesses news text and classifies it as positive, neutral, or negative.</p>
-            <div class="project-actions">
-              <a href="https://github.com/theraevv/Machine-Learning-Projects/blob/main/Sentiment%20Analysis/index.ipynb">View sentiment notebook</a>
-            </div>
-          </article>
-          <article class="project-card project-summary">
-            <p class="project-stack">Python · Streamlit · yfinance</p>
-            <h3 class="card-title">Stock Viewer</h3>
-            <p class="card-desc">A Streamlit dashboard for exploring and plotting historical stock closing prices.</p>
-            <div class="project-actions">
-              <a href="https://github.com/theraevv/portfolio-site/blob/main/stock_viewer.py">View dashboard source</a>
-            </div>
-          </article>
-        </div>
-      </section>
-      <section class="section project-section" aria-labelledby="more-experiments">
-        <div class="section-head"><h2 id="more-experiments">MORE EXPERIMENTS</h2></div>
-        <ul class="project-list">
-          <li><a href="https://github.com/theraevv/Machine-Learning-Projects/tree/main/Spam">Spam detection</a> · Text classification experiments for email and messages.</li>
-          <li><a href="https://github.com/theraevv/Machine-Learning-Projects/tree/main/Thesis">FAQ chatbot research</a> · Thesis notebooks exploring text similarity with TF-IDF.</li>
-          <li><a href="https://github.com/theraevv/portfolio-site/blob/main/app.py">Health awareness prototypes</a> · Educational classifier experiments for diabetes and mental health awareness.</li>
-        </ul>
-        <a class="text-link" href="https://github.com/theraevv">Browse more on GitHub</a>
-      </section>
-    </main>
-    <footer class="site-footer">© <span id="year"></span> RAEV.EXE · END OF LEVEL</footer>
-    <script src="./script.js"></script>
-  </body>
-</html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore Raev’s web apps, analytics notebooks, and machine learning experiments, with project details and source links."><meta name="theme-color" content="#181818"><title>Projects | Raevfolio</title>
+
+<link rel="stylesheet" href="./styles.css"></head><body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><a href="./index.html" class="brand" aria-label="Raevfolio home">RAEV.EXE</a><nav class="main-nav" aria-label="Main navigation"><a href="./index.html">Home</a><a href="./projects.html" aria-current="page">Projects</a><a href="./about.html">About</a></nav><button id="theme-toggle" class="theme-toggle" type="button" hidden>Light mode</button></header>
+<main id="main"><section class="section hero--compact"><h1>Projects</h1><p class="lead">Web apps, data investigations, and machine learning experiments. Explore what each project does, how it works, and where to find it.</p></section>
+<section class="project-library" aria-label="Project library"><div id="project-tools" class="project-tools" hidden><div class="filter-group" role="group" aria-label="Filter projects by category"><button type="button" data-filter="All projects" aria-pressed="true">All projects</button><button type="button" data-filter="Machine learning" aria-pressed="false">Machine learning</button><button type="button" data-filter="Data analytics" aria-pressed="false">Data analytics</button><button type="button" data-filter="Web development" aria-pressed="false">Web development</button></div><div class="search-group"><label for="project-search">Find a project</label><input id="project-search" type="search" placeholder="Search name, tool, or topic" autocomplete="off"><button type="button" id="reset-filters">Reset</button></div><p id="project-count" role="status" aria-live="polite">12 projects</p></div>
+<div id="project-results"><article class="project-entry" id="touchline" data-category="Machine learning">
+      <div class="project-meta"><span>Machine learning</span><span>Web app</span><span>Private source</span></div>
+      <div class="project-body"><div><h2>Touchline</h2><p>A football analysis app for exploring team form, comparing matchups, and inspecting model predictions.</p><p class="project-stack">React, TypeScript, FastAPI, scikit-learn, XGBoost</p></div>
+      <div class="project-links"><a href="https://touchline-football-phi.vercel.app">Open Touchline</a></div></div>
+      <details><summary>Project details<span class="sr-only">: Touchline</span></summary><div class="detail-copy"><p>Combines XGBoost, Random Forest, and MLP outcome models with Poisson goal projections. The interface includes team analysis, scoreline probabilities, and evaluation metrics from a chronological holdout.</p><p class="project-note">Results-only data has coverage gaps. Model agreement is not calibrated certainty, and squad-value features are inactive in the supplied models.</p></div></details>
+    </article><article class="project-entry" id="market-cartridge" data-category="Machine learning">
+      <div class="project-meta"><span>Machine learning</span><span>Web app</span><span>Private source</span></div>
+      <div class="project-body"><div><h2>Market Cartridge</h2><p>A stock and ETF direction forecasting dashboard that compares price, headline sentiment, and combined signals.</p><p class="project-stack">Next.js, FastAPI, Python, XGBoost</p></div>
+      <div class="project-links"><a href="https://market-cartridge.vercel.app/">Open Market Cartridge</a></div></div>
+      <details><summary>Project details<span class="sr-only">: Market Cartridge</span></summary><div class="detail-copy"><p>Supports 1, 5, and 20 trading-day horizons, preset training baskets, and custom five-ticker baskets. The dashboard exposes signal evaluation, sample counts, and comparisons against a baseline.</p><p class="project-note">An experimental forecasting project. Historical evaluation varies by ticker and horizon; news coverage is shorter and uneven.</p></div></details>
+    </article><article class="project-entry" id="bakery" data-category="Web development">
+      <div class="project-meta"><span>Web development</span><span>Business website</span><span>Public source</span></div>
+      <div class="project-body"><div><h2>Epong’s Bakery</h2><p>A bilingual bakery storefront with a browsable product catalog and an owner-facing product manager.</p><p class="project-stack">Next.js, TypeScript, Tailwind CSS, Supabase</p></div>
+      <div class="project-links"><a href="https://epongs-bakery.vercel.app/">Visit bakery site</a><a href="https://github.com/theraevv/epongs-bakery">View source</a></div></div>
+      <details><summary>Project details<span class="sr-only">: Epong’s Bakery</span></summary><div class="detail-copy"><p>The repository includes product editing, availability controls, image uploads, and Supabase integration. Built around the needs of a local bakery in Tangub City.</p><p class="project-note">The README lists starter catalog prices as placeholders. Product-management code is present; production configuration is separate.</p></div></details>
+    </article><article class="project-entry" id="superstore" data-category="Data analytics">
+      <div class="project-meta"><span>Data analytics</span><span>Notebook & report</span><span>Private source</span></div>
+      <div class="project-body"><div><h2>Superstore sales &amp; profitability</h2><p>An exploratory retail analysis of where sales become profit or loss across products, locations, and discounts.</p><p class="project-stack">Python, pandas, Matplotlib, seaborn, scikit-learn</p></div>
+      <div class="project-links"><span class="source-note">Source kept private</span></div></div>
+      <details><summary>Project details<span class="sr-only">: Superstore sales &amp; profitability</span></summary><div class="detail-copy"><p>Cleans and validates order lines, explores monthly and regional performance, and defines a profit-estimation experiment with a chronological holdout and a median baseline.</p><p class="project-note">Discount associations do not establish causation. The model estimates profit for a known sale, rather than forecasting future sales. Model scores are not claimed.</p></div></details>
+    </article><article class="project-entry" id="crop" data-category="Machine learning">
+      <div class="project-meta"><span>Machine learning</span><span>Notebook</span><span>Public source</span></div>
+      <div class="project-body"><div><h2>Crop Recommendation</h2><p>An experimental crop classifier using soil nutrients, pH, temperature, humidity, and rainfall.</p><p class="project-stack">Python, pandas, scikit-learn</p></div>
+      <div class="project-links"><a href="https://github.com/theraevv/Machine-Learning-Projects/tree/main/Crop%20Recomendation/index.ipynb">View crop notebook</a></div></div>
+      <details><summary>Project details<span class="sr-only">: Crop Recommendation</span></summary><div class="detail-copy"><p>The notebook and accompanying dataset explore crop recommendation from environmental inputs. The portfolio repository also contains a Flask prediction endpoint for a serialized crop model.</p><p class="project-note">An experimental classification project; the static portfolio does not run model predictions.</p></div></details>
+    </article><article class="project-entry" id="sentiment" data-category="Machine learning">
+      <div class="project-meta"><span>Machine learning</span><span>Notebook & Python app</span><span>Public source</span></div>
+      <div class="project-body"><div><h2>News Sentiment Analysis</h2><p>A text classification project that labels news headlines as positive, neutral, or negative.</p><p class="project-stack">Python, NLTK, TF-IDF, scikit-learn, yfinance</p></div>
+      <div class="project-links"><a href="https://github.com/theraevv/Machine-Learning-Projects/tree/main/Sentiment%20Analysis">Explore sentiment project</a></div></div>
+      <details><summary>Project details<span class="sr-only">: News Sentiment Analysis</span></summary><div class="detail-copy"><p>Includes text cleaning, tokenization, lemmatization, a saved TF-IDF vectorizer, and a script that retrieves company news for classification.</p><p class="project-note">Local experiments require the saved artifacts and NLTK resources. No shared accuracy score is claimed.</p></div></details>
+    </article><article class="project-entry" id="stock-viewer" data-category="Data analytics">
+      <div class="project-meta"><span>Data analytics</span><span>Streamlit app</span><span>Public source</span></div>
+      <div class="project-body"><div><h2>Stock Data Dashboard</h2><p>An interactive dashboard for comparing historical stock closing prices over a chosen date range.</p><p class="project-stack">Python, Streamlit, pandas, yfinance, Matplotlib</p></div>
+      <div class="project-links"><a href="https://github.com/theraevv/portfolio-site/blob/main/stock_viewer.py">View dashboard source</a><a href="https://github.com/theraevv/Machine-Learning-Projects/tree/main/Stock%20Extractor%20%2B%20Streamlit%20visual">Explore notebook &amp; app</a></div></div>
+      <details><summary>Project details<span class="sr-only">: Stock Data Dashboard</span></summary><div class="detail-copy"><p>Accepts multiple ticker symbols, retrieves adjusted price history, charts closing prices, and offers a ticker-filtered table with CSV export.</p><p class="project-note">Runs as a separate Streamlit application. Data availability depends on the price provider.</p></div></details>
+    </article><article class="project-entry" id="spam" data-category="Machine learning">
+      <div class="project-meta"><span>Machine learning</span><span>Notebook & Python script</span><span>Public source</span></div>
+      <div class="project-body"><div><h2>Spam detection</h2><p>Text classification experiments that distinguish spam from ordinary messages.</p><p class="project-stack">Python, TF-IDF, scikit-learn, joblib</p></div>
+      <div class="project-links"><a href="https://github.com/theraevv/Machine-Learning-Projects/tree/main/Spam">Explore spam project</a></div></div>
+      <details><summary>Project details<span class="sr-only">: Spam detection</span></summary><div class="detail-copy"><p>Combines TF-IDF text features with message length, word counts, and spam-keyword counts. The repository includes training notebooks and a local inference script.</p><p class="project-note">The inference script requires matching model and vectorizer artifacts in its working directory.</p></div></details>
+    </article><article class="project-entry" id="faq" data-category="Machine learning">
+      <div class="project-meta"><span>Machine learning</span><span>Thesis notebooks</span><span>Public source</span></div>
+      <div class="project-body"><div><h2>FAQ chatbot research</h2><p>Thesis experiments for matching user questions to FAQ intents and responses.</p><p class="project-stack">Python, NLTK, TF-IDF, Random Forest</p></div>
+      <div class="project-links"><a href="https://github.com/theraevv/Machine-Learning-Projects/tree/main/Thesis">Explore thesis notebooks</a></div></div>
+      <details><summary>Project details<span class="sr-only">: FAQ chatbot research</span></summary><div class="detail-copy"><p>Explores tokenization, lemmatization, TF-IDF features, intent classification, and similarity-based response handling with a structured FAQ dataset.</p><p class="project-note">Research notebooks rather than a hosted chatbot. Training-set results are not presented as generalization performance.</p></div></details>
+    </article><article class="project-entry" id="diabetes" data-category="Machine learning">
+      <div class="project-meta"><span>Machine learning</span><span>Flask API prototype</span><span>Public source</span></div>
+      <div class="project-body"><div><h2>Diabetes classifier prototype</h2><p>An educational classifier prototype that accepts structured symptom inputs through a Flask endpoint.</p><p class="project-stack">Python, Flask, pandas, scikit-learn</p></div>
+      <div class="project-links"><a href="https://github.com/theraevv/portfolio-site/blob/main/app.py">View API source</a></div></div>
+      <details><summary>Project details<span class="sr-only">: Diabetes classifier prototype</span></summary><div class="detail-copy"><p>The API validates expected inputs, builds a model-compatible data frame, and returns the serialized classifier’s label.</p><p class="project-note">Educational prototype only; not a diagnostic tool. The static website does not host this API.</p></div></details>
+    </article><article class="project-entry" id="mental-health" data-category="Machine learning">
+      <div class="project-meta"><span>Machine learning</span><span>Flask API prototype</span><span>Public source</span></div>
+      <div class="project-body"><div><h2>Mental health awareness prototype</h2><p>An educational API experiment using structured lifestyle inputs with three saved classifiers.</p><p class="project-stack">Python, Flask, pandas, scikit-learn</p></div>
+      <div class="project-links"><a href="https://github.com/theraevv/portfolio-site/blob/main/app.py">View API source</a></div></div>
+      <details><summary>Project details<span class="sr-only">: Mental health awareness prototype</span></summary><div class="detail-copy"><p>Includes separate serialized models for burnout, depression, and anxiety labels, with preprocessing that aligns inputs to expected model columns.</p><p class="project-note">Educational prototype only; not a clinical assessment. The static website does not host this API.</p></div></details>
+    </article><article class="project-entry" id="portfolio" data-category="Web development">
+      <div class="project-meta"><span>Web development</span><span>Portfolio website</span><span>Public source</span></div>
+      <div class="project-body"><div><h2>Raevfolio</h2><p>This portfolio: a lightweight, responsive project library with an arcade-inspired identity.</p><p class="project-stack">HTML, CSS, JavaScript, Vercel</p></div>
+      <div class="project-links"><a href="https://github.com/theraevv/portfolio-site">View portfolio source</a></div></div>
+      <details><summary>Project details<span class="sr-only">: Raevfolio</span></summary><div class="detail-copy"><p>Static pages make the full project collection available without JavaScript. Search, category filters, and a persistent theme add progressive enhancements.</p><p class="project-note">Model demos live in separate Python applications; this deployment serves the portfolio pages.</p></div></details>
+    </article></div><div id="empty-projects" class="empty-state" hidden><h2>No matching projects</h2><p>Try another search or reset the filters to see every project.</p></div></section>
+<section class="contact-strip"><h2>Want to know more about a project?</h2><p>I’m happy to discuss the approach and the work behind it.</p><a class="cta" href="mailto:raev.epong@outlook.com">Ask Raev about a project</a></section></main>
+<footer class="site-footer"><a class="footer-brand" href="./index.html">RAEV.EXE</a><p>Data, models, and things you can use.</p><div><a href="mailto:raev.epong@outlook.com">Email Raev</a><a href="https://github.com/theraevv">GitHub</a><span>© <span id="year">2026</span> Raev</span></div></footer>
+<script src="./script.js"></script></body></html>
+
+
