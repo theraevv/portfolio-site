@@ -1,84 +1,51 @@
-# Vercel Deployment Guide
+# Deployment guide
 
-## Option 1: Vercel + Serverless Functions (Recommended)
+This repository contains three different runtime targets. They should be deployed independently.
 
-Vercel supports Python serverless functions, allowing you to run your Flask backend as API routes.
+## 1. Static portfolio frontend (Vercel)
 
-### Project Structure for Vercel
+The Vercel configuration serves the HTML, CSS, and JavaScript assets. It does not deploy the Flask API or the serialized ML models; those are excluded by `.vercelignore`.
 
+1. Import this repository into Vercel.
+2. Use the **Other** framework preset.
+3. Leave the build command empty.
+4. Set the output directory to the repository root (or follow the Vercel static deployment defaults for this configuration).
+5. Deploy the site.
+
+The frontend's `config.js` currently uses same-origin API requests outside local development. Because the Flask API is a separate service, set the production API base URL in `config.js` to the deployed backend origin before deploying the frontend.
+
+## 2. Flask ML API (Render or another Python host)
+
+Deploy the Flask application as a separate Python web service.
+
+- Root directory: repository root
+- Build command: `pip install -r requirements-api.txt`
+- Start command: `gunicorn app:app`
+- Required model files: preserve the `models/` directory and its expected filenames in the deployed service.
+
+Configure the `CORS_ORIGINS` environment variable on the API host with the exact production frontend origin(s), comma-separated. For example:
+
+```text
+CORS_ORIGINS=https://your-portfolio.vercel.app
 ```
-portfolio-site/
-├── api/
-│   └── index.py          # Main API handler
-├── static/               # HTML, CSS, JS files
-│   ├── index.html
-│   ├── styles.css
-│   └── ...
-├── models/               # .pkl model files
-│   ├── spam_model.pkl
-│   └── ...
-├── requirements.txt
-└── vercel.json
-```
 
-### Steps
+Do not include a trailing slash in an origin. For local development, the application defaults to common localhost origins.
 
-1. **Install Vercel CLI**
-   ```bash
-   npm i -g vercel
-   ```
+After deployment, test the API health and each prediction endpoint. Confirm the deployed model artifacts are compatible with the installed scikit-learn/joblib versions.
 
-2. **Restructure for Vercel**
-   - Move all HTML/CSS/JS to a `static/` folder
-   - Create `api/index.py` as the entry point
-   - Create `vercel.json` config
+## 3. Stock Viewer (Streamlit Community Cloud)
 
-3. **Deploy**
-   ```bash
-   vercel
-   ```
+Deploy `stock_viewer.py` as a separate Streamlit app.
 
-## Option 2: Static Frontend Only (No ML Backend)
+- Main file: `stock_viewer.py`
+- Dependencies: `requirements-stock.txt`
 
-If you only need the frontend without ML predictions:
+If the deployment interface requires a file named `requirements.txt`, configure the app with the appropriate dependency file or use a dedicated deployment branch. Do not install the full ML API stack unnecessarily.
 
-1. Connect your GitHub repo to [vercel.com](https://vercel.com)
-2. Framework preset: **Other**
-3. Build command: *(empty)*
-4. Output directory: `/` (root)
-5. Deploy
+## Important deployment limitations
 
-The frontend will work but API calls will fail.
-
-## Option 3: Vercel Frontend + Render Backend
-
-1. **Frontend on Vercel:**
-   - Deploy static files to Vercel
-   - Update `config.js` with your Render backend URL:
-     ```javascript
-     const API_BASE = "https://your-app.onrender.com";
-     ```
-
-2. **Backend on Render:**
-   - Deploy Flask app to [render.com](https://render.com)
-   - Upload model files to `models/` directory
-
-## Option 4: Streamlit Cloud for Stock Viewer
-
-This repository now includes a Streamlit app entrypoint at `stock_viewer.py`.
-
-1. Go to [streamlit.io/cloud](https://streamlit.io/cloud).
-2. Connect your GitHub repository.
-3. Set the app file to `stock_viewer.py`.
-4. Deploy and open the public URL.
-
-Once deployed, the Stock Viewer app will be publicly viewable.
-
-> Note: The portfolio site is deployed as a static site on Vercel. Python files and Streamlit app files are excluded from the Vercel build using `.vercelignore`.
-
-## Current Setup
-
-This project is currently configured for **Option 3**:
-- `config.js` has `API_BASE = ""` (same-origin)
-- `app.py` has CORS enabled for cross-origin requests
-- Update `config.js` when deploying frontend and backend separately
+- The Flask API currently uses a configurable CORS allowlist, but CORS is not authentication.
+- The health-related predictions are demonstrations and must not be used for diagnosis or treatment.
+- Model files are serialized Python artifacts. Only deploy trusted artifacts and keep the training/runtime library versions compatible.
+- Dependency files currently specify package names without exact pins. Establish and test a lock/pinned environment before treating deployment as reproducible.
+- Do not claim that the Vercel static deployment also hosts the Flask prediction API.
