@@ -242,3 +242,62 @@ h1,h2,h3 { letter-spacing:-.03em; }
 
 .contact-section:focus-visible { outline:none; }
 .contact-section:focus-visible h2 { text-decoration:underline; text-decoration-color:var(--focus); text-decoration-thickness:2px; text-underline-offset:.2em; }
+
+
+.home-hero { min-height:clamp(540px, 71vh, 710px); }
+.hero-copy { padding-top:clamp(165px, 26vh, 250px); }
+.hero-aside { top:39%; }
+.hero-aside>a { font-size:14px; font-weight:650; }
+.roles { padding:0 3.25rem 5rem; scroll-margin-top:12px; }
+.roles fieldset {
+  border:0;
+  margin:0;
+  padding:0;
+  min-width:0;
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+}
+.roles label {
+  cursor:pointer;
+  text-align:center;
+  padding:1.7rem .3rem;
+  font-size:clamp(18px,2vw,30px);
+  font-weight:650;
+  letter-spacing:-.03em;
+  color:var(--muted);
+  border-bottom:2px solid var(--rule);
+}
+.roles input:focus-visible + label { outline:3px solid var(--focus); outline-offset:-4px; }
+.roles label:hover, .roles input:checked + label { color:var(--action); border-color:currentColor; }
+.role-work {
+  display:none;
+  grid-column:1/-1;
+  grid-template-columns:1.1fr 1fr;
+  gap:8vw;
+  align-items:center;
+  padding:4rem 0;
+}
+#data-analyst:checked ~ #data-analyst-work,
+#data-scientist:checked ~ #data-scientist-work,
+#ai-ml-engineer:checked ~ #ai-ml-engineer-work { display:grid; }
+.role-work h2 { font-size:clamp(32px,3.5vw,56px); line-height:1.08; letter-spacing:-.04em; }
+.role-work p { margin:1.3rem 0; line-height:1.6; max-width:58ch; }
+.role-work .skills, .role-projects span, .background-note p { color:var(--muted); font-size:15px; }
+.role-projects a { display:grid; gap:.4rem; padding:1.25rem 0; text-decoration:none; color:var(--ink); border-bottom:1px solid var(--rule); }
+.role-projects strong { font-size:clamp(20px,2vw,28px); letter-spacing:-.025em; }
+.role-projects a:hover strong { color:var(--action); text-decoration:underline; }
+.background-note { display:grid; grid-template-columns:1.2fr 1fr auto; gap:2rem; border-top:1px solid var(--rule); padding-top:2rem; align-items:start; }
+.background-note strong { display:block; color:var(--ink); margin-bottom:.35rem; }
+@media(max-width:1100px) {
+  .roles { padding-inline:2rem; }
+}
+@media(max-width:760px) {
+  .home-hero { min-height:635px; }
+  .hero-copy { padding-top:150px; }
+  .hero-aside { top:auto; bottom:2rem; }
+  .hero-portrait { bottom:0; height:65%; }
+  .roles { padding:0 1.25rem 3rem; }
+  .roles label { font-size:clamp(14px,3.6vw,18px); padding:1.15rem .2rem; text-wrap:balance; }
+  .role-work, .background-note { grid-template-columns:1fr; gap:1.5rem; }
+  .role-work { padding:2rem 0; }
+}
