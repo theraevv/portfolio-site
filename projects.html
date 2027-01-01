@@ -32,66 +32,85 @@
     <main>
       <section class="section hero">
         <h1>Projects</h1>
-        <p class="lead">
-          ML models built for real-world problems with simple interfaces and
-          practical outcomes.
-        </p>
+        <p class="lead">Explore my apps, data analyses and machine learning experiments.</p>
       </section>
 
       <section class="section">
         <div class="section-head">
           <h2>Featured Work</h2>
-          <p>Clickable cards with focused, real-world work.</p>
         </div>
-
         <div class="cards-grid">
-          <div class="project-card hover-card">
-            <div>
-              <h3 class="card-title">Crop Recommendation</h3>
-              <p class="card-desc">ML model that suggests crops given soil and weather inputs.</p>
-              <small class="card-note">Results are experimental and provided for demonstration only.</small>
-            </div>
-          </div>
+          <article class="project-card">
+            <h3 class="card-title">Touchline</h3>
+            <p class="card-desc">Compare three match prediction models and explore projected goals across ten football leagues and international competitions.</p>
+            <a href="https://touchline-football-phi.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open app for Touchline">Open app ↗</a>
+          </article>
 
-          <div class="project-card hover-card">
-            <div>
-              <h3 class="card-title">Early Diabetes Awareness</h3>
-              <p class="card-desc">A lightweight form-based predictor highlighting early warning signs.</p>
-              <small class="card-note">Not medical advice — model outputs are probabilistic.</small>
-            </div>
-          </div>
+          <article class="project-card">
+            <h3 class="card-title">Market Cartridge</h3>
+            <p class="card-desc">Compare stock and ETF forecasts based on price history, headline sentiment, or both over 1, 5, or 20 trading days.</p>
+            <a href="https://market-cartridge.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Open dashboard for Market Cartridge">Open dashboard ↗</a>
+          </article>
 
-          <div class="project-card hover-card">
-            <div>
-              <h3 class="card-title">Mental Health Awareness</h3>
-              <p class="card-desc">Screening-style interface to explore mental health indicators.</p>
-              <small class="card-note">For awareness and demonstration purposes only.</small>
-            </div>
-          </div>
+          <article class="project-card">
+            <h3 class="card-title">Superstore Profitability</h3>
+            <p class="card-desc">I analyzed 9,994 retail order lines to find which products lost money despite strong sales.</p>
+            <details><summary>Findings</summary>Tables accounted for $17,725 in losses. Across all products, 18.72% of order lines lost money.</details>
+          </article>
 
-          <div class="project-card hover-card">
-            <div>
-              <h3 class="card-title">Spam Detector</h3>
-              <p class="card-desc">NLP-based classifier that flags likely spam messages.</p>
-              <small class="card-note">Predictions are probabilistic and may be incorrect.</small>
-            </div>
-          </div>
+          <article class="project-card">
+            <h3 class="card-title">ClipForge Local</h3>
+            <p class="card-desc">I built a local video editor that uses audio peaks and chat activity to suggest highlights from long recordings.</p>
+            <details><summary>How I tested it</summary>I exported synthetic footage with FFmpeg, checked audio, duration and frame size, then decoded a frame near the end to catch incomplete exports.</details>
+          </article>
 
-          <div class="project-card hover-card">
-            <div>
-              <h3 class="card-title">Sentiment Analysis</h3>
-              <p class="card-desc">Analyze sentiment of text using an NLP model trained on news data.</p>
-              <small class="card-note">Use for exploration; results are not definitive.</small>
-            </div>
-          </div>
+          <article class="project-card">
+            <h3 class="card-title">Epong’s Bakery</h3>
+            <p class="card-desc">A bilingual website for a bakery in Tangub City, built with Next.js and TypeScript.</p>
+            <a href="https://github.com/theraevv/epongs-bakery" target="_blank" rel="noopener noreferrer" aria-label="View source for Epong’s Bakery">View source ↗</a>
+          </article>
 
-          <div class="project-card hover-card">
-            <div>
-              <h3 class="card-title">Stock Viewer</h3>
-              <p class="card-desc">Live Streamlit app for exploring stock data and visualizations.</p>
-              <small class="card-note">Hosted separately as a Streamlit app.</small>
-            </div>
-          </div>
+          <article class="project-card">
+            <h3 class="card-title">FAQ Thesis</h3>
+            <p class="card-desc">Explore the question-and-answer data and Python notebooks behind my thesis.</p>
+            <a href="https://github.com/theraevv/Machine-Learning-Projects/tree/main/Thesis" target="_blank" rel="noopener noreferrer" aria-label="View notebooks for FAQ Thesis">View notebooks ↗</a>
+          </article>
+
+          <article class="project-card">
+            <h3 class="card-title">Crop Recommendation</h3>
+            <p class="card-desc">Suggest crops based on soil and weather measurements. The predictions are experimental.</p>
+            <a href="https://github.com/theraevv/Machine-Learning-Projects/tree/main/Crop%20Recomendation" target="_blank" rel="noopener noreferrer" aria-label="View notebook for Crop Recommendation">View notebook ↗</a>
+          </article>
+
+          <article class="project-card">
+            <h3 class="card-title">Early Diabetes Awareness</h3>
+            <p class="card-desc">A Flask endpoint that estimates risk from form inputs. For demonstration only, not medical advice.</p>
+            <a href="https://github.com/theraevv/portfolio-site/blob/main/app.py#L254" target="_blank" rel="noopener noreferrer" aria-label="View API code for Early Diabetes Awareness">View API code ↗</a>
+          </article>
+
+          <article class="project-card">
+            <h3 class="card-title">Mental Health Awareness</h3>
+            <p class="card-desc">An experimental screening tool for burnout, depression and anxiety indicators. For awareness only.</p>
+            <a href="https://github.com/theraevv/portfolio-site/blob/main/app.py#L189" target="_blank" rel="noopener noreferrer" aria-label="View API code for Mental Health Awareness">View API code ↗</a>
+          </article>
+
+          <article class="project-card">
+            <h3 class="card-title">Spam Detector</h3>
+            <p class="card-desc">Explore the text classification notebook and datasets used to flag potential spam.</p>
+            <a href="https://github.com/theraevv/Machine-Learning-Projects/tree/main/Spam" target="_blank" rel="noopener noreferrer" aria-label="View notebook for Spam Detector">View notebook ↗</a>
+          </article>
+
+          <article class="project-card">
+            <h3 class="card-title">Sentiment Analysis</h3>
+            <p class="card-desc">Explore how preprocessing affects sentiment classification on news text.</p>
+            <a href="https://github.com/theraevv/Machine-Learning-Projects/tree/main/Sentiment%20Analysis" target="_blank" rel="noopener noreferrer" aria-label="View notebooks for Sentiment Analysis">View notebooks ↗</a>
+          </article>
+
+          <article class="project-card">
+            <h3 class="card-title">Stock Viewer</h3>
+            <p class="card-desc">Explore historical prices in a Streamlit app and inspect the accompanying modeling notebook.</p>
+            <a href="https://github.com/theraevv/Machine-Learning-Projects/tree/main/Stock%20Extractor%20%2B%20Streamlit%20visual" target="_blank" rel="noopener noreferrer" aria-label="View source for Stock Viewer">View source ↗</a>
+          </article>
 
           <a class="project-link-card" href="https://github.com/theraevv" target="_blank" rel="noopener noreferrer">
             <div>

@@ -118,10 +118,14 @@ main {
 }
 
 .hero {
-  min-height: min(75vh, 700px);
+  min-height: 0;
   display: grid;
   align-content: center;
   gap: 1rem;
+}
+
+#home {
+  min-height: min(75vh, 700px);
 }
 
 .tag {
@@ -187,7 +191,7 @@ h2 {
 .cards-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
 }
 
 .project-card {
@@ -195,25 +199,65 @@ h2 {
   background: linear-gradient(180deg, var(--card), var(--card-dark));
   border-radius: var(--radius);
   overflow: clip;
-}
-
-.hover-card {
-  padding: 1rem;
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
-  cursor: default;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.4rem;
 }
 
-.hover-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 20px 40px rgba(0,0,0,0.45);
-  border-color: rgba(100,140,255,0.25);
+.project-card a,
+.project-card details {
+  margin-top: auto;
+  color: var(--accent);
 }
 
-.hover-card div {
-  max-width: calc(100% - 90px);
+.project-card summary {
+  cursor: pointer;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+#resumes {
+  scroll-margin-top: 7rem;
+}
+
+.resume-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.resume-grid a {
+  gap: 1rem;
+}
+
+.resume-grid small {
+  white-space: nowrap;
+}
+
+.cards-grid > .project-link-card {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 600px) {
+  .site-header {
+    flex-wrap: wrap;
+    row-gap: 0.5rem;
+  }
+
+  .main-nav {
+    order: 1;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .resume-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .card-title {
